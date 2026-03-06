@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" /><title>LeakBase</title>
+<style>
+body {background-color: #f2f2f2;}
+.content {display: flex; flex-wrap: wrap;}
+.block {width: 45%; margin: 1%; border-radius: 10px; padding: 10px; background-color: white;}
+.left {width: 80%; margin-left: 20%;}
+.right {width: 20%; position: fixed; right: 0; top: 80px;}
+.title {font-size: 24px; font-weight: bold; margin-top: 20px;}
+.block-title {font-size: 18px; font-weight: bold;}
+.block-text {font-size: 14px; margin-top: 5px; line-height: 1.5em;}
+.block-text p {margin: 5px 0;}
+.nav {background-color: #333; position: fixed; left: 0; top: 0; width: 20%; height: 100%; overflow: auto;}
+.nav a {color: white; display: block; padding: 10px; text-decoration: none;}
+.nav a:hover {background-color: #ddd; color: black;}
+.active {background-color: #4CAF50;}
+.nav-title {color: white; font-size: 24px; font-weight: bold; padding: 10px;}
+</style>
+</head>
+<body>
+<div class='nav'>
+<div class='nav-title'>Table of Contents</div>
+<a href='#p1'><b>🎵Deezer</b></a>
+<a href='#p2'><b>📚Collection</b></a>
+<a href='#p3'><b>☁️Cloudata</b></a>
+<a href='#p4'><b>🔒PasswordIndex</b></a>
+<a href='#p5'><b>📒Badoo</b></a>
+<a href='#p6'><b>📁iMesh</b></a>
+<a href='#p7'><b>❇️VK 1.2023</b></a>
+<a href='#p8'><b>📜Adobe</b></a>
+<a href='#p9'><b>👨‍💼JobStreet</b></a>
+<a href='#p10'><b>🛍️Tokopedia</b></a>
+<a href='#p11'><b>🗃️Collection #5</b></a>
+<a href='#p12'><b>🐦Twitter 200M</b></a>
+<a href='#p13'><b>🗣️Telegram Chats</b></a>
+<a href='#p14'><b>🐷NeoPets</b></a>
+<a href='#p15'><b>🗃️Collection #1</b></a>
+<a href='#p16'><b>📁TaiLieu</b></a>
+<a href='#p17'><b>📦Collection of 7,651 databases</b></a>
+<a href='#p18'><b>🍓AdultFriendFinder 2016</b></a>
+<a href='#p19'><b>🌬️Sogaz</b></a>
+<a href='#p20'><b>🤖AiType</b></a>
+<a href='#p21'><b>✅VK 2012</b></a>
+<a href='#p22'><b>🛍︎Ga$$Pacc</b></a>
+<a href='#p23'><b>👫JustDate</b></a>
+<a href='#p24'><b>💽Last.fm</b></a>
+<a href='#p25'><b>🍏YouNow</b></a>
+<a href='#p26'><b>🕵️‍BreachedForum Combolists</b></a>
+<a href='#p27'><b>💲JD.com</b></a>
+<a href='#p28'><b>💼Modern Business Solutions</b></a>
+<a href='#p29'><b>🗃️Collection #2</b></a>
+<a href='#p30'><b>🪖VNG</b></a>
+<a href='#p31'><b>📁cBANK</b></a>
+<a href='#p32'><b>💔AshleyMadison</b></a>
+<a href='#p33'><b>🌄TeraBase64</b></a>
+<a href='#p34'><b>📰Ngs.ru</b></a>
+<a href='#p35'><b>🦴Wishbone 2020</b></a>
+<a href='#p36'><b>🎭DonJuji</b></a>
+<a href='#p37'><b>🪐LovePlanet</b></a>
+<a href='#p38'><b>👓Luxottica</b></a>
+<a href='#p39'><b>📱IPMart</b></a>
+<a href='#p40'><b>🧳Exploit.In</b></a>
+<a href='#p41'><b>🎮LeagueSpy</b></a>
+<a href='#p42'><b>📱HiAPK</b></a>
+<a href='#p43'><b>👙Fling</b></a>
+<a href='#p44'><b>🪬MIX Database</b></a>
+<a href='#p45'><b>🦸‍Heroes of Newerth</b></a>
+<a href='#p46'><b>💬NNM-club.ru</b></a>
+<a href='#p47'><b>🧕Iran Telegram</b></a>
+<a href='#p48'><b>🗃️Collection #3</b></a>
+<a href='#p49'><b>🪩Gfan</b></a>
+<a href='#p50'><b>☄MySpace</b></a>
+<a href='#p51'><b>🖼500px</b></a>
+<a href='#p52'><b>💔Mate1</b></a>
+<a href='#p53'><b>🪔Wattpad</b></a>
+<a href='#p54'><b>🏢DailyMotion</b></a>
+<a href='#p55'><b>🗄464 Millions MIX Database</b></a>
+<a href='#p56'><b>📸123RF</b></a>
+<a href='#p57'><b>🪅GGCorp</b></a>
+<a href='#p58'><b>🗂Nitro</b></a>
+<a href='#p59'><b>🐕Zynga</b></a>
+<a href='#p60'><b>🔍Cit0Day</b></a>
+<a href='#p61'><b>🌳MyHeritage</b></a>
+<a href='#p62'><b>❓SprashivaiRu</b></a>
+<a href='#p63'><b>🛩️UTair</b></a>
+<a href='#p64'><b>🥫Onliner Spambot</b></a>
+<a href='#p65'><b>🕸️Tunngle</b></a>
+<a href='#p66'><b>🕵️‍CrimeAgency</b></a>
+<a href='#p67'><b>🔐LeakBase Collection</b></a>
+<a href='#p68'><b>💳Neteller</b></a>
+<a href='#p69'><b>🛸DNS (2022)</b></a>
+<a href='#p70'><b>🛴Whoosh-bike</b></a>
+<a href='#p71'><b>📨Rambler</b></a>
+<a href='#p72'><b>👥ForumCommunity</b></a>
+<a href='#p73'><b>📨VerificationsIO</b></a>
+<a href='#p74'><b>🤐AntiPublic</b></a>
+<a href='#p75'><b>🤺OnRPG</b></a>
+<a href='#p76'><b>📥MechoDownload</b></a>
+<a href='#p77'><b>📡Animoto</b></a>
+<a href='#p78'><b>📞Numpass 31kk+</b></a>
+<a href='#p79'><b>📹Aipai</b></a>
+<a href='#p80'><b>🎧ReverbNation</b></a>
+<a href='#p81'><b>🏋️MyFitnessPal</b></a>
+<a href='#p82'><b>💭Disqus</b></a>
+<a href='#p83'><b>🕸️000webhost</b></a>
+<a href='#p84'><b>🎥TNAFlix</b></a>
+<a href='#p85'><b>👥Gravatar scrape 2023</b></a>
+<a href='#p86'><b>🖊️Canva</b></a>
+<a href='#p87'><b>🇻🇳Gamevn</b></a>
+<a href='#p88'><b>💰CryptoArchiveNoPublik</b></a>
+<a href='#p89'><b>🧿EyeEm</b></a>
+<a href='#p90'><b>💌Love.mail.ru</b></a>
+<a href='#p91'><b>🎍SubaGames</b></a>
+<a href='#p92'><b>📔Taringa</b></a>
+<a href='#p93'><b>✈️Telegram 2020</b></a>
+<a href='#p94'><b>🔒NumPass 80M</b></a>
+<a href='#p95'><b>🛡ArmorGames</b></a>
+<a href='#p96'><b>💌InterPals</b></a>
+<a href='#p97'><b>🥑Aptoide</b></a>
+<a href='#p98'><b>👁️Zeeroq</b></a>
+<a href='#p99'><b>✨Netlog</b></a>
+<a href='#p100'><b>👽︎LolZTeam.net</b></a>
+<a href='#p101'><b>🪟Microsoft</b></a>
+<a href='#p102'><b>🎏Taobao</b></a>
+<a href='#p103'><b>♨NetEase</b></a>
+<a href='#p104'><b>💿︎8tracks</b></a>
+<a href='#p105'><b>💻︎2844</b></a>
+<a href='#p106'><b>🧰Pemiblanc</b></a>
+<a href='#p107'><b>🐼Dodonew</b></a>
+<a href='#p108'><b>⚡MindJolt</b></a>
+</div>
+<div class='left'>
+<div class='content'>
+<div id='p1' class='block'>
+<div class='block-title'><b>🎵Deezer</b></div>
+<div class='block-text'><br>At the end of 2022, music streaming service Deezer reported a data breach that affected more than 240 million customers. The breach occurred due to a backup published in mid-2019 by a third-party partner. The affected data included 229 million emails, as well as IP addresses, usernames, gender, dates of birth and geographic locations of customers.<br><br><b>📩Email: </b> <code>redevils0072000@yahoo.fr</code><br><b>📆Registration date: </b> <code>2008-12-20</code><br><b>🎂Date of Birth: </b> <code>1984-12-24</code><br><b>🇦🇺Language: </b> fr<br><b>🌃City: </b> Poitiers<br><b>👤Name: </b> JrOm<br><b>👤Nick: </b> redevils0072000<br><b>👤Surname: </b> BrOuar<br><b>🗾A country: </b> FR<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>redevils11@hotmail.fr</code><br><b>📆Registration date: </b> <code>2007-11-05</code><br><b>🎂Date of Birth: </b> <code>1984-04-30</code><br><b>🇦🇺Language: </b> en<br><b>👤Name: </b> SÃ©b<br><b>👤Nick: </b> redevils11<br><b>👤Surname: </b> Guigal<br><b>🗾A country: </b> FR<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>sofiane.tbatou@gmail.com</code><br><b>📆Registration date: </b> <code>2014-11-21</code><br><b>🎂Date of Birth: </b> <code>1991-01-01</code><br><b>🇦🇺Language: </b> fr<br><b>🌃City: </b> SAINT-BERAIN-SUR-DHEUNE<br><b>👤Nick: </b> Redevils<br><b>🗾A country: </b> FR<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>marseille1924@hotmail.fr</code><br><b>📆Registration date: </b> <code>2012-12-02</code><br><b>🎂Date of Birth: </b> <code>1990-02-02</code><br><b>🇦🇺Language: </b> fr<br><b>👤Nick: </b> Redevils<br><b>🗾A country: </b> FR<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>redevils-vlad@mail.ru</code><br><b>📆Registration date: </b> <code>2016-04-11</code><br><b>🎂Date of Birth: </b> <code>1996-01-01</code><br><b>🇦🇺Language: </b> ru<br><b>👤Nick: </b> <code>Ð’Ð»Ð°Ð´Ð¸Ðº</code><br><b>🗾A country: </b> GB<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>redevils0072000@yahoo.fr</code><br><b>📆Registration date: </b> <code>2008-12-20</code><br><b>🎂Date of Birth: </b> <code>1984-12-24</code><br><b>🇦🇺Language: </b> fr<br><b>🎧︎Listening time in hours: </b> 0.0<br><b>👤Nick: </b> redevils0072000<br><b>💶total amount: </b> 0.0<br><b>📜Subscriptions: </b> 3<br><b>🗾A country: </b> FR<br><b>🚻Floor: </b> M<br><b>🦻Number of listening days: </b> 0<br><br><b>📩Email: </b> <code>redevils11@hotmail.co.uk</code><br><b>📆Registration date: </b> <code>2013-04-08</code><br><b>🇦🇺Language: </b> en<br><b>👤Nick: </b> Kashman514<br><b>🗾A country: </b> GB<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>redevils01@hotmail.fr</code><br><b>📆Registration date: </b> <code>2009-03-01</code><br><b>🎂Date of Birth: </b> <code>1979-08-14</code><br><b>🇦🇺Language: </b> fr<br><b>🌃City: </b> NOISY-LE-GRAND<br><b>🍎Platform: </b> telco_orange_fr<br><b>👤Name: </b> *k<br><b>👤Nick: </b> redevils01<br><b>🗾A country: </b> FR<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>axel77124@live.fr</code><br><b>📆Registration date: </b> <code>2013-01-24</code><br><b>🎂Date of Birth: </b> <code>1986-02-28</code><br><b>🇦🇺Language: </b> fr<br><b>🌃City: </b> CRÃ©GY-LÃ¨S-MEAUX<br><b>👤Nick: </b> Redevils<br><b>🗾A country: </b> FR<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>marseille1924@hotmail.fr</code><br><b>📆Registration date: </b> <code>2012-12-02</code><br><b>🎂Date of Birth: </b> <code>1990-02-02</code><br><b>🇦🇺Language: </b> fr<br><b>🎧︎Listening time in hours: </b> 0.0<br><b>👤Nick: </b> Redevils<br><b>💶total amount: </b> 0.0<br><b>📜Subscriptions: </b> 0<br><b>🗾A country: </b> FR<br><b>🚻Floor: </b> M<br><b>🦻Number of listening days: </b> 0<br><br><b>📩Email: </b> <code>redevils28@hotmail.fr</code><br><b>📆Registration date: </b> <code>2018-05-22</code><br><b>🎂Date of Birth: </b> <code>1979-06-02</code><br><b>🇦🇺Language: </b> fr<br><b>🌃City: </b> SCEAUX<br><b>👤Full name: </b> Redevils Mancunien<br><b>👤Nick: </b> Mancunien Redevils<br><b>🗾A country: </b> FR<br><b>🚻Floor: </b> M<br><br></div>
+</div>
+<div id='p2' class='block'>
+<div class='block-title'><b>📚Collection</b></div>
+<div class='block-text'><br>In January 2019, a collection of 5 parts appeared on a hacker forum, representing a combination of data from different sites. The collection contained 108 thousand files with a total size of 870GB. These files contained 26 billion lines containing email and password. However, many values ​​were repeated many times, and there were only 4.3 billion unique pairs. And yet this collection is considered the biggest leak in history.<br><br><b>📩Email: </b> <code>redevils61@gmail.com</code><br><b>🔑Password: </b> shane330<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils2008@yahoo.com</code><br><b>🔑Password: </b> huyhoang<br><br><b>📩Email: </b> <code>redevils79@yahoo.com</code><br><b>🔑Password: </b> sublime<br><b>🔖Collection numbers: </b> 1,2,5<br><br><b>📩Email: </b> <code>redevils2009@gmail.com</code><br><b>🔑Password: </b> pylirabi<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils4ever@live.co.uk</code><br><b>🔑Password: </b> 8sl958<br><br><b>📩Email: </b> <code>redevils666@hotmail.com</code><br><b>🔑Password: </b> barcelona1<br><b>🔖Collection numbers: </b> 1,2,4<br><br><b>📩Email: </b> <code>redevils2276@hotmail.com</code><br><b>🔑Password: </b> <code>68243455</code><br><b>🔖Collection numbers: </b> 2,3,4<br><br><b>📩Email: </b> <code>redevils8333@mail.ru</code><br><b>🔑Password: </b> fupebo62<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils2430@aol.com</code><br><b>🔑Password: </b> irishpimp2<br><b>🔖Collection numbers: </b> 2,5<br><br><b>📩Email: </b> <code>redevils6@mail.ru</code><br><b>🔑Password: </b> fupebo62<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils77@aim.com</code><br><b>🔑Password: </b> jourdan21<br><b>🔖Collection numbers: </b> 2,4,5<br><br><b>📩Email: </b> <code>redevils83@yahoo.com.sg</code><br><b>🔑Password: </b> arifjoe<br><b>🔖Collection numbers: </b> 2,5<br><br><b>📩Email: </b> <code>redevils6519@yahoo.com</code><br><b>🔑Password: </b> whs1965<br><b>🔖Collection numbers: </b> 2,4,5<br><br><b>📩Email: </b> <code>redevils82013@mail.ru</code><br><b>🔑Password: </b> fupebo62<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils83@mail.ru</code><br><b>🔑Password: </b> fupebo62<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils83@yahoo.com.sg</code><br><b>🔑Password: </b> <code>123456</code><br><b>🔖Collection numbers: </b> 2,5<br><br><b>📩Email: </b> <code>redevils8111@mail.ru</code><br><b>🔑Password: </b> fupebo62<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils813@mail.ru</code><br><b>🔑Password: </b> fupebo62<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils3@mail.ru</code><br><b>🔑Password: </b> fupebo62<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils61@gmail.com</code><br><b>🔑Password: </b> ducati<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils20@bk.ru</code><br><b>🔑Password: </b> zatchbell1<br><b>🔖Collection numbers: </b> 1,2,4<br><br><b>📩Email: </b> <code>redevils7@yahoo.com</code><br><b>🔑Password: </b> reddevils7<br><br><b>📩Email: </b> <code>redevils82@yahoo.com</code><br><b>🔑Password: </b> SG65133d<br><br><b>📩Email: </b> <code>redevils23@ymail.com</code><br><b>🔑Password: </b> ruzters<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils2276@yahoo.com</code><br><b>🔑Password: </b> <code>68243455</code><br><br><b>📩Email: </b> <code>redevils8222@mail.ru</code><br><b>🔑Password: </b> fupebo62<br><b>🔖Collection numbers: </b> 2,4<br><br><b>📩Email: </b> <code>redevils22@mail.ru</code><br><b>🔑Password: </b> fupebo62<br><b>🔖Collection numbers: </b> 2,4<br><br></div>
+</div>
+<div id='p3' class='block'>
+<div class='block-title'><b>☁️Cloudata</b></div>
+<div class='block-text'><br>Cloudata is a telegram channel that publishes email-pass databases and sells access to them (while regularly deceiving buyers and taking away their access after purchase). This collection contains all the leaks they sell. Relevance - May 18, 2023. Initially, all databases weighed 338GB (11 billion rows). After removing duplicates and data from the collections, about 2 billion remained. Some of the data was generated automatically.<br><br><b>🔑Password: </b> rubyqujo<br><b>👤Nick: </b> redevils23<br><br><b>📩Email: </b> <code>redevils2587@att.net</code><br><b>🔑Password: </b> Blazehockey8<br><br><b>📩Email: </b> <code>redevils7777acd@yandex.ru</code><br><b>🔑Password: </b> tanya1967<br><br><b>📩Email: </b> <code>redevils333@mail.ru</code><br><b>🔑Password: </b> fupebo62<br><br><b>📩Email: </b> <code>redevils77772015@yandex.ru</code><br><b>🔑Password: </b> tanya1967<br><br><b>📩Email: </b> <code>redevils4201955@windowslive.com</code><br><b>🔑Password: </b> Gozde1552020tony<br><br><b>📩Email: </b> <code>redevils23@hotmail.com</code><br><b>🔑Password: </b> ehaabwahid1<br><br><b>📩Email: </b> <code>redevils7777@inbox.ru</code><br><b>🔑Password: </b> tanya1967<br><br><b>🔑Password: </b> giorgio86<br><b>👤Nick: </b> redevils84<br><br><b>📩Email: </b> <code>redevils4@gmail.com</code><br><b>🔑Password: </b> Fupebo62<br><br><b>📩Email: </b> <code>redevils7777@ya.ru</code><br><b>🔑Password: </b> tanya1967<br><br><b>📩Email: </b> <code>redevils66@aim.com</code><br><b>🔑Password: </b> jourdan10<br><br><b>📩Email: </b> <code>redevils7777@mail.ru</code><br><b>🔑Password: </b> tanya1967<br><br><b>🔑Password: </b> arifjoe<br><b>👤Nick: </b> redevils83.sg<br><br><b>📩Email: </b> <code>redevils25@free.fr</code><br><b>🔑Password: </b> United1<br><br><b>📩Email: </b> <code>redevils25@free.fr</code><br><b>🔑Password: </b> United*<br><br><b>📩Email: </b> <code>redevils77772@yandex.ru</code><br><b>🔑Password: </b> tanya1967<br><br><b>🔑Password: </b> zatchbell1<br><b>👤Nick: </b> Redevils20<br><br><b>📩Email: </b> <code>redevils77@yahoo.com</code><br><b>🔑Password: </b> sandra11<br><br><b>📩Email: </b> <code>redevils7777666@yandex.ru</code><br><b>🔑Password: </b> tanya1967<br><br><b>📩Email: </b> <code>redevils25@free.fr</code><br><b>🔑Password: </b> United123<br><br><b>📩Email: </b> <code>redevils7777111@yandex.ru</code><br><b>🔑Password: </b> tanya1967<br><br><b>📩Email: </b> <code>redevils77772016@yandex.ru</code><br><b>🔑Password: </b> tanya1967<br><br></div>
+</div>
+<div id='p4' class='block'>
+<div class='block-title'><b>🔒PasswordIndex</b></div>
+<div class='block-text'><br>This is an inverse index created in March 2023. It allows you to search for all emails associated with a particular password. This index contains 1.3 billion unique passwords and 3.2 billion emails for which they were used. Enter the received emails into the search to get more information.<br><br><b>🔑Password: </b> redevils25<br><b>📨Emails: </b> <code>rubenmartins@ipvc.pt</code><br><br><b>🔑Password: </b> redevils6<br><b>📨Emails: </b> <code>joshua_malone@hotmail.com; joshuamalone@hotmail.co.uk; simmi_ss@visir.is; simmiss@visir.is; simmisumo@gmail.com</code><br><br><b>🔑Password: </b> redevils777<br><b>📨Emails: </b> <code>fisherfab5@bigpond.com.au</code><br><br><b>🔑Password: </b> redevils8<br><b>📨Emails: </b> <code>brukslyadarjun@hotmail.com; healthwell@eircom.net; wj@singmail.com</code><br><br><b>🔑Password: </b> Redevils21li<br><b>📨Emails: </b> <code>bishreds@hotmail.com</code><br><br><b>🔑Password: </b> ReDevils654<br><b>📨Emails: </b> <code>raeesahendricks@ymail.com</code><br><br><b>🔑Password: </b> redevils59661<br><b>📨Emails: </b> <code>knop_k@mail.ru; knop_k@rambler.ru; shalaska@rambler.ru</code><br><br><b>🔑Password: </b> Redevils26<br><b>📨Emails: </b> <code>a.hardwick26@gmail.com; cassinrp@muohio.edu</code><br><br><b>🔑Password: </b> redevils84<br><b>📨Emails: </b> <code>mitchellsalazar@yahoo.com</code><br><br><b>🔑Password: </b> redevils666<br><b>📨Emails: </b> <code>alex_ungureanu13@yahoo.com; alex_ungureanu14@gmail.com; alex_ungureanu14@yahoo.com; fisherfab5@bigpond.com.au; alex_ungureanu15@yahoo.com</code><br><br><b>🔑Password: </b> redevils5<br><b>📨Emails: </b> <code>fisherfab5@bigpond.com; jjovini@epost.de; jjovini@gmx.de; jjovini@hotmail.com; jjovini@yahoo.de; jjovini@lycos.de; jjovini@web.de; nannipierimicky@htomail.it</code><br><br><b>🔑Password: </b> Redevils21<br><b>📨Emails: </b> <code>amorty_21@hotmail.com</code><br><br><b>🔑Password: </b> redevils3<br><b>📨Emails: </b> <code>chocbis@hotmail.com; fisherfab5@bigpond.com.au; scritchfieldjacob@gmail.com; tengtw@hotmail.com</code><br><br><b>🔑Password: </b> redevils7manuntd<br><b>📨Emails: </b> <code>lord_astaroth@ukr.net</code><br><br></div>
+</div>
+<div id='p5' class='block'>
+<div class='block-title'><b>📒Badoo</b></div>
+<div class='block-text'><br>In June 2016, a leak occurred from the Badoo website. The data contained 112 million unique email addresses with personal data including names, dates of birth and passwords stored as MD5 hashes.<br><br><b>📩Email: </b> <code>redevils69@hotmail.com</code><br><b>🔑Password: </b> 8ddb2250208cf8f3190039f2eebb1e40<br><b>🎂Date of Birth: </b> <code>1979-01-01</code><br><b>👤Name: </b> Paulo<br><b>👤Surname: </b> Paulo<br><b>👴Age: </b> 34<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>redevils61@gmail.com</code><br><b>🔑Password: </b> 454b650d4e78b35310719fdb05bb077a<br><b>🎂Date of Birth: </b> <code>1971-04-01</code><br><b>👤Name: </b> Ringo<br><b>👤Surname: </b> Cowboy<br><b>👤Surname: </b> Ringo<br><b>👴Age: </b> 41<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>redevils21@hotmail.com</code><br><b>🔑Password: </b> 8b9853c423e6dec0b009fcff9b683d0b<br><b>🎂Date of Birth: </b> <code>0000-00-00</code><br><b>👤Name: </b> Sotiris<br><b>👤Surname: </b> Basilikopoulos<br><b>👤Surname: </b> Sotiris<br><b>👴Age: </b> 0<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>redevils23@hotmail.com</code><br><b>🔑Password: </b> rubyqujo<br><br><b>📩Email: </b> <code>redevils2009@hotmail.it</code><br><b>🔑Password: </b> d56e586933b234f361c5c5cfb7083fca<br><b>🎂Date of Birth: </b> <code>1990-03-12</code><br><b>👤Name: </b> Modestino<br><b>👤Surname: </b> Dello Russo<br><b>👤Surname: </b> Modestino<br><b>👴Age: </b> 23<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>redevils23@hotmail.com</code><br><b>🔑Password: </b> 2a41a64c38881f39bec2dba30bbbca7b<br><b>🎂Date of Birth: </b> <code>1992-12-23</code><br><b>👤Surname: </b> Alroy<br><b>👴Age: </b> 20<br><b>🚻Floor: </b> M<br><br></div>
+</div>
+<div id='p6' class='block'>
+<div class='block-title'><b>📁iMesh</b></div>
+<div class='block-text'><br>In September 2013, the iMesh media sharing client was hacked. About 50 million accounts have been exposed. In mid-2016, the data leaked online and included emails, IPs, names, and salted MD5 hashes.<br><br><b>📩Email: </b> <code>sa.esposito@tiscali.it</code><br><b>🔑Password: </b> REDEVILS<br><br><b>📩Email: </b> <code>redevils06@hotmail.co.uk</code><br><b>🔑Password: </b> kettering<br><br><b>📩Email: </b> <code>redevils09@hotmail.co.uk</code><br><b>🔐Encrypted password: </b> 1da45851aadce319a40311a415c82602<br><b>🍚Salt: </b> <code>86728421</code><br><b>🎯IP: </b> 62.30.83.121<br><b>👤Nick: </b> zelga09<br><br><b>📩Email: </b> <code>foresight73@hotmail.com</code><br><b>🔑Password: </b> redevils<br><br><b>📩Email: </b> <code>lukangove_1992@hotmail.com</code><br><b>🔐Encrypted password: </b> 69bead4fd4cda5fbb1a44f52332c3af0<br><b>🍚Salt: </b> <code>7381345</code><br><b>🎯IP: </b> 82.6.23.211<br><b>👤Nick: </b> redevils<br><br><b>📩Email: </b> <code>shezza2@hotmail.co.uk</code><br><b>🔑Password: </b> redevils<br><br><b>📩Email: </b> <code>redevils.96@hotmail.it</code><br><b>🔑Password: </b> nebbia<br><br><b>📩Email: </b> <code>rhys_m_13@hotmail.co.uk</code><br><b>🔑Password: </b> redevils<br><br><b>📩Email: </b> <code>ngoctramrf9t@gmail.com</code><br><b>🔑Password: </b> redevils<br><br><b>📩Email: </b> <code>benzin_rammns@hotmail.com</code><br><b>🔑Password: </b> redevils<br><br><b>📩Email: </b> <code>hk-ci@live.fr</code><br><b>🔑Password: </b> redevils<br><br><b>📩Email: </b> <code>luqman@hotmail.com</code><br><b>🔑Password: </b> redevils<br><br></div>
+</div>
+<div id='p7' class='block'>
+<div class='block-title'><b>❇️VK 1.2023</b></div>
+<div class='block-text'><br>This is parsing data from the Russian social network VKontakte, obtained in early 2023. the database contains 115 million users and includes public information from their profiles - names, phone numbers, education data, avatars and other information.<br><br><b>📞Telephone: </b> 2<br><b>🎂Date of Birth: </b> 16.6.1999<br><b>❤️Relationships: </b> в активном поиске<br><b>🆔VK ID: </b> https://vk.com/id250065685<br><b>🌃City: </b> Одесса<br><b>👤Name: </b> Максим<br><b>👤Nick: </b> redevils007<br><b>👤Surname: </b> Алиев<br><b>👪Relatives: </b> id155623605,брат/сестра,<br><b>🖼️Avatar: </b> https://sun4-10.userapi.com/s/v1/ig2/sEryBoKyS04QAKErTqHCA2PtnuiX58Jk8UZNWYel6-u8bF0r26tfuiEahdz9CrHhhQuOQgg_yK6u3zQraBCso5xc.jpg?size=400x400&quality=95&crop=183,5,766,766&ava=1<br><b>🗾A country: </b> Украина<br><b>🚻Floor: </b> M<br><br><b>🎂Date of Birth: </b> 16.5<br><b>🆔VK ID: </b> https://vk.com/id29725295<br><b>🌃City: </b> Харьков<br><b>👤Name: </b> Владислав<br><b>👤Nick: </b> redevils<br><b>👤Surname: </b> Данильченко<br><b>📜Description: </b> Если не можешь изменить ситуацию –измени отношение к ней<br><b>🖼️Avatar: </b> https://sun4-17.userapi.com/s/v1/if1/KTEsm9QIMMvyoHaPVl0mX7FHSwt0Q1_08xEtkzagENpdn9CBZAQAX4fDAsmdJkU7SX45PWA0.jpg?size=321x321&quality=96&crop=149,309,321,321&ava=1<br><b>🗾A country: </b> Украина<br><b>🚻Floor: </b> M<br><br></div>
+</div>
+<div id='p8' class='block'>
+<div class='block-title'><b>📜Adobe</b></div>
+<div class='block-text'><br>In October 2013, 153 million Adobe accounts were hacked, containing names, emails, encrypted passwords and text hints. The cryptography of the passwords was terrible and they were quickly cracked.<br><br><b>📩Email: </b> <code>redevils11@hormail.co.uk</code><br><b>🔑Password: </b> MkUyDZtTGOY=<br><br><b>📩Email: </b> <code>redevils_89@hotmail.com</code><br><b>🔑Password: </b> s7sf1WtqjbDINF+G++BX7w==<br><b>🔏Password hint: </b> name<br><br><b>📩Email: </b> <code>redevilssj4@hotmail.com</code><br><b>🔑Password: </b> 9cFJuu56wivioxG6CatHBw==<br><br><b>📩Email: </b> <code>redevilspes10@live.it</code><br><b>🔑Password: </b> hT3uSMxG12SmGfl9Ef7QDA==<br><br><b>📩Email: </b> <code>redevils_vikalp@yahoo.co.in</code><br><b>🔑Password: </b> 3mQlEovCTko=<br><b>🔏Password hint: </b> red devils<br><br><b>📩Email: </b> <code>redevilstyle@hotmail.com</code><br><b>🔑Password: </b> mB1tjXMUI3I=<br><b>🔏Password hint: </b> pseudo geek<br><br><b>📩Email: </b> <code>redevils@daum.net</code><br><b>🔑Password: </b> nVcjDwzoL7HioxG6CatHBw==<br><br><b>📩Email: </b> <code>redevils2006@tiscali.it</code><br><b>🔑Password: </b> agRGj5rtLD8=<br><br><b>📩Email: </b> <code>redevils11@hotmail.co.uk</code><br><b>🔑Password: </b> jG0x6scMoKE=<br><b>🔏Password hint: </b> manu<br><br><b>📩Email: </b> <code>redevils122@hotmail.com</code><br><b>🔐Partial password: </b> <code>××××××××0▯</code><br><br></div>
+</div>
+<div id='p9' class='block'>
+<div class='block-title'><b>👨‍💼JobStreet</b></div>
+<div class='block-text'><br>In October 2017, Malaysian website lowyat.net published an article about a huge set of hacked data affecting millions of Malaysians after someone posted it for sale on forums. The data covers several leaks, including job site JobStreet. It occurred in March 2012 and affected 4 million users. Data includes emails, names, gender, dates of birth, phone numbers, addresses and passwords.<br><br><b>📩Email: </b> <code>redevils13@yahoo.com</code><br><b>🔐Encrypted password: </b> ZH2nrC38eHyaoEnAkLQGJyhm4bfI0EMc<br><b>📞Telephone: </b> <code>08161330881</code><br><b>📆Registration date: </b> 2011-06-27 01:08:54<br><b>🎂Date of Birth: </b> <code>1983-04-13</code><br><b>🏷️Login: </b> <code>redevils13@yahoo.com</code><br><b>👤Name: </b> eva<br><b>👤Surname: </b> damayanti<br><b>🚻Floor: </b> 0<br><br><b>📩Email: </b> <code>redevilsz@hotmail.com</code><br><b>🔐Encrypted password: </b> wFefBdlfMcWlHRUnrfxllw==<br><b>📞Telephone: </b> <code>0164423430</code><br><b>📆Registration date: </b> 2010-03-29 08:28:09<br><b>🎂Date of Birth: </b> <code>1987-07-13</code><br><b>🏘️Address: </b> no 21 jalan GP 11<br><b>🌃City: </b> taman gadong perdana<br><b>🏤Postal code: </b> 75200<br><b>🏷️Login: </b> <code>redevilsz@hotmail.com</code><br><b>👤Name: </b> jong wah<br><b>👤Surname: </b> chan<br><b>🚻Floor: </b> 1<br><br></div>
+</div>
+<div id='p10' class='block'>
+<div class='block-title'><b>🛍️Tokopedia</b></div>
+<div class='block-text'><br>In April 2020, Indonesia's largest online store was hacked. The hacker forum posted 90 million lines of data, including emails, names, gender, dates of birth and passwords in the form of SHA2-384 hashes.<br><br><b>📩Email: </b> <code>redevils2003@gmail.com</code><br><b>🔐Encrypted password: </b> be61737be4b65562b5fc497fbb753f1b54908e355141f61766187fc7f86b51ecd62a9f10e8330a80fcdf3c2474aef3c2<br><b>📞Telephone: </b> <code>085842736750</code><br><b>📆Last Activity: </b> 2017-05-26 14:32:15.103899<br><b>📆Registration date: </b> 2017-05-26 14:30:35.403863<br><b>🎂Date of Birth: </b> <code>1991-01-10</code><br><b>🍚Salt: </b> 2cce<br><b>👤Full name: </b> Redevils<br><b>🚻Floor: </b> 1<br><br><b>📩Email: </b> <code>redevils.aa@gmail.com</code><br><b>🔐Encrypted password: </b> ba7403a3ca269609fd2bbce55429c3317376d9c1cffe744a0de22639fd5eec451270433f90c4625ae62dcdd8ffd86b52<br><b>📞Telephone: </b> <code>085256384888</code><br><b>📆Last Activity: </b> 2016-12-29 10:51:28.956676<br><b>📆Registration date: </b> 2016-12-29 10:50:43.368787<br><b>🎂Date of Birth: </b> <code>1988-05-12</code><br><b>🍚Salt: </b> 5970<br><b>👤Full name: </b> ARI ARDI<br><b>🚻Floor: </b> 1<br><br></div>
+</div>
+<div id='p11' class='block'>
+<div class='block-title'><b>🗃️Collection #5</b></div>
+<div class='block-text'><br>In January 2019, 5 collections appeared on a popular hacker forum, representing a combination of data from many other leaks. The fifth collection contains 16 thousand files with a total size of 42 gigabytes. The files contained 1.25 billion pairs of emails and passwords, but there were only 600 million unique strings. Unlike other collections, there was often information about which site the data was leaked from.<br><br><b>📩Email: </b> <code>redevils3@yahoo.com</code><br><b>🔑Password: </b> 67ac5152642dff98af062ad72d2acf77<br><b>🌐Leak site: </b> porneskimo.com<br><br><b>📩Email: </b> <code>redevils82@yahoo.com</code><br><b>🔑Password: </b> SG65133d<br><b>🌐Leak site: </b> alora.io<br><br><b>📩Email: </b> <code>redevils3@yahoo.com</code><br><b>🔑Password: </b> 67ac5152642dff98af062ad72d2acf77<br><b>🌐Leak site: </b> МД5 (1)<br><br><b>📩Email: </b> <code>redevils83@yahoo.com.sg</code><br><b>🔑Password: </b> 0fa788c3584a5af2cf6fdeff717e1f43<br><b>🌐Leak site: </b> ir.chartnexus.com<br><br><b>📩Email: </b> <code>redevils23@hotmail.com</code><br><b>🔑Password: </b> rubyqujo<br><b>🌐Leak site: </b> Badoo.com<br><br></div>
+</div>
+<div id='p12' class='block'>
+<div class='block-title'><b>🐦Twitter 200M</b></div>
+<div class='block-text'><br>In January 2022, a vulnerability in the Twitter platform allowed a hacker to create a database of emails and phone numbers of 200 million users of the social platform. In August 2022, Twitter reported that the vulnerability was related to a bug introduced in June 2021. The data included emails, phone numbers, username, biography, location and profile photo.<br><br><b>📩Email: </b> <code>redevils77@aim.com</code><br><b>📆Registration date: </b> 06.10.2011 00:53:26<br><b>👤Full name: </b> Christopher<br><b>👤Nick: </b> redevils77<br><b>😻Number of subscribers: </b> 0<br><br><b>📩Email: </b> <code>redevils23@hotmail.com</code><br><b>📆Registration date: </b> 10.11.2012 06:06:57<br><b>👤Full name: </b> ehaab<br><b>👤Nick: </b> ehaabwahid1<br><b>😻Number of subscribers: </b> 7<br><br><b>📩Email: </b> <code>marcioflg@hotmail.com</code><br><b>📆Registration date: </b> 18.06.2020 18:11:23<br><b>👤Full name: </b> Redevils30<br><b>👤Nick: </b> Redevils301<br><b>😻Number of subscribers: </b> 4<br><br></div>
+</div>
+<div id='p13' class='block'>
+<div class='block-title'><b>🗣️Telegram Chats</b></div>
+<div class='block-text'><br>In 2022, using parsing public Telegram channels, 6.3 million records about their participants were collected. These records contain their IDs, names, phone numbers and channels in which these users are members. There are also descriptions of these channels and information about whether the user has a fraud mark.<br><br><b>🏷️Title: </b> Яндекс.Флуд<br><b>👤Name: </b> JasFF<br><b>👤Nick: </b> redevils20<br><b>📢Channel ID: </b> <code>1183818521</code><br><b>📢Telegram channel: </b> yandexflood<br><b>🗝ID: </b> <code>256183231</code><br><br><b>🏷️Title: </b> JailGeek | Chat<br><b>👤Name: </b> JasFF<br><b>👤Nick: </b> redevils20<br><b>📢Channel ID: </b> <code>1100327979</code><br><b>📢Telegram channel: </b> jailgeek_chat<br><b>🗝ID: </b> <code>256183231</code><br><br><b>🏷️Title: </b> Luke4316 Official Telegram<br><b>👤Name: </b> Simone<br><b>👤Nick: </b> Redevils24<br><b>📢Channel ID: </b> <code>1146337435</code><br><b>📢Telegram channel: </b> luke4316tg<br><b>🗝ID: </b> <code>606403733</code><br><br></div>
+</div>
+<div id='p14' class='block'>
+<div class='block-title'><b>🐷NeoPets</b></div>
+<div class='block-text'><br>In May 2016, a dataset from virtual pet website Neopets leaked online. The data contains dates of birth, IP, gender and names, as well as almost 27 million emails. Passwords were stored in plain text.<br><br><b>📩Email: </b> <code>callum.casebow@lineone.net</code><br><b>🔑Password: </b> redevils<br><b>🎂Date of Birth: </b> <code>1988-03-11</code><br><b>👤Full name: </b> Liam  Scott<br><b>👤Nick: </b> leetobe<br><b>🗾A country: </b> GB6<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>scott_j_penco@hotmail.com</code><br><b>🔑Password: </b> manchester10<br><b>🎂Date of Birth: </b> <code>1991-04-20</code><br><b>🎯IP: </b> 99.225.145.120<br><b>👤Full name: </b> Scott<br><b>👤Nick: </b> redevils10<br><b>🗾A country: </b> CA<br><b>🚻Floor: </b> M<br><br><b>📩Email: </b> <code>redevils1226@aol.com</code><br><b>🔑Password: </b> cmac24<br><b>🎂Date of Birth: </b> <code>1993-12-26</code><br><b>🎯IP: </b> 98.27.222.19<br><b>👤Full name: </b> Chris<br><b>👤Nick: </b> redevil24<br><b>🗾A country: </b> US<br><b>🚻Floor: </b> M<br><br></div>
+</div>
+<div id='p15' class='block'>
+<div class='block-title'><b>🗃️Collection #1</b></div>
+<div class='block-text'><br>In January 2019, 5 collections appeared on a popular hacker forum, representing a combination of data from many other leaks. This is the first collection found. It contained 12,300 files with a total size of 87 GB. The collection contains more than 2.5 billion lines with emails and passwords for them. There were only 1.25 billion unique rows. For many strings, the site where the leak occurred was indicated.<br><br><b>📩Email: </b> <code>redevils2009@hotmail.it</code><br><b>🔑Password: </b> pylirabi<br><b>🌐Leak site: </b> Zoosk.com [53,782,400]<br><br><b>📩Email: </b> <code>redevils4ever@live.co.uk</code><br><b>🔑Password: </b> 8sl958<br><b>🌐Leak site: </b> Evony.com [28kk]<br><br><b>📩Email: </b> <code>redevils23@hotmail.com</code><br><b>🔑Password: </b> rubyqujo<br><b>🌐Leak site: </b> Badoo.com [25,8kk]<br><br><b>📩Email: </b> <code>redevils2118@netscape.net</code><br><b>🔑Password: </b> rmadrid2118<br><b>🌐Leak site: </b> Zoosk.com [53,782,400]<br><br></div>
+</div>
+<div id='p16' class='block'>
+<div class='block-title'><b>📁TaiLieu</b></div>
+<div class='block-text'><br>In November 2019, Vietnamese education website TaiLieu suffered a data breach, exposing the records of 7.3 million customers. The data included nicknames, usernames, emails, dates of birth, gender, and passwords in the form of unsalted MD5 hashes. TaiLieu did not respond to a message about the incident.<br><br><b>📩Email: </b> <code>redevils1059@yahoo.com.vn</code><br><b>🔐Encrypted password: </b> 018a9567ea15470312c40d3e5d6bbcd4<br><b>🎂Date of Birth: </b> <code>5-10-1990</code><br><b>👤Name: </b> Phi<br><b>👤Surname: </b> Há»ng Tuáº¥n<br><b>🚻Floor: </b> 1<br><br><b>📩Email: </b> <code>redevils1102@gmail.com</code><br><b>🔐Encrypted password: </b> e10adc3949ba59abbe56e057f20f883e<br><b>👤Name: </b> cong<br><b>👤Surname: </b> tran tien<br><b>🚻Floor: </b> 0<br><br><b>📩Email: </b> <code>redevilschampion@yahoo.com</code><br><b>🔐Encrypted password: </b> c6bdc5ec5be576f344c268f5ef6a23c7<br><b>👤Name: </b> hoÃ ng<br><b>👤Surname: </b> tuáº¥n<br><b>🚻Floor: </b> 0<br><br></div>
+</div>
+<div id='p17' class='block'>
+<div class='block-title'><b>📦Collection of 7,651 databases</b></div>
+<div class='block-text'><br>In December 2022, all databases from the hacker data trading site were made publicly available. A total of 7,651 leaks were published. The data contained only plaintext emails and passwords. A total of 493 million records in all databases.<br><br><b>📩Email: </b> <code>redevils7@hotmail.com</code><br><b>🔑Password: </b> c5c9dc1affa199eda2cafee09f130fb2<br><b>🌐Leak site: </b> mygl3a.com<br><br><b>📩Email: </b> <code>redevils2008@yahoo.com</code><br><b>🔑Password: </b> huyhoang<br><b>🌐Leak site: </b> Gamecom.com<br><br><b>📩Email: </b> <code>redevils61@tiscali.it</code><br><b>🔑Password: </b> ducati<br><b>🌐Leak site: </b> studiouniversal.it<br><br><b>📩Email: </b> <code>redevils3@yahoo.com</code><br><b>🔑Password: </b> 67ac5152642dff98af062ad72d2acf77<br><b>🌐Leak site: </b> ╨Ь╨Ф5 (1)<br><br><b>📩Email: </b> <code>redevils4ever@live.co.uk</code><br><b>🔑Password: </b> 8sl958<br><b>🌐Leak site: </b> Evony<br><br></div>
+</div>
+<div id='p18' class='block'>
+<div class='block-title'><b>🍓AdultFriendFinder 2016</b></div>
+<div class='block-text'><br>In October 2016, adult entertainment company Friend Finder suffered a massive data breach. The exposed data included names, SHA-1 hashed passwords, and 170 million unique emails. This company was previously hacked in May 2015, but then the leak contained only 4 million records.<br><br><b>📩Email: </b> <code>redevils123@hotmail.com</code><br><b>🔐Encrypted password: </b> a71404db01c02fad2c62843b55c76b8c154fb782<br><b>🇦🇺Language: </b> english<br><b>👤Nick: </b> rm_redevils123<br><br><b>📩Email: </b> <code>redevils013@yahoo.com</code><br><b>🔐Encrypted password: </b> guitarhero<br><b>📆Last Activity: </b> 2011-08-01 14:25:33<br><b>🇦🇺Language: </b> english<br><b>👤Nick: </b> reddevilz2<br><br><b>📩Email: </b> <code>redevils.nouri@gmail.com</code><br><b>🔐Encrypted password: </b> U9ESB<br><b>📆Last Activity: </b> 2011-11-01 07:50:57<br><b>🇦🇺Language: </b> french<br><b>👤Nick: </b> rm_redevils85<br><br></div>
+</div>
+<div id='p19' class='block'>
+<div class='block-title'><b>🌬️Sogaz</b></div>
+<div class='block-text'><br>In April 2023, an SQL dump of the Russian insurance company SOGAZ (sogaz-life.ru) appeared in the public domain. The published database contained 8.3 million rows. The records included full names, dates of birth, nicknames, telephone numbers, emails, places of work and passwords in the form of MD5 hashes with salt. Data current as of October 21, 2022.<br><br><b>📩Email: </b> <code>redevils77@gmail.com</code><br><b>🔐Encrypted password: </b> _b7D_E1i41a2cf9e78c9fe131e9b041f795b07b0<br><b>📞Telephone: </b> <code>79114115466</code><br><b>📆Registration date: </b> 2020-11-07 14:40:17<br><b>📆release date: </b> 2020-11-07 15:19:00<br><b>📆date: </b> 2021-12-19 03:52:59<br><b>🎂Date of Birth: </b> <code>1993-11-04</code><br><b>👤Name: </b> ВИКТОР<br><b>👤Nick: </b> <code>redevils77@gmail.com</code><br><b>👤Surname: </b> ВАЛЕРЬЕВИЧ<br><b>👤Surname: </b> ИСАКОВ<br><b>🚪Number of login attempts: </b> 0<br><br></div>
+</div>
+<div id='p20' class='block'>
+<div class='block-title'><b>🤖AiType</b></div>
+<div class='block-text'><br>In December 2017, the ai.type virtual keyboard application was compromised. A huge amount of data was exposed to the public on an unsecured MongoDB instance. The 577 GB dataset contained extensive personal information, including more than 20 million unique email addresses, as well as social media profiles and address book contacts.<br><br><b>📩Email: </b> <code>redevils11@gmail.com</code><br><b>🇦🇺Language: </b> ar_AEen_GB<br><b>🌃City: </b> Manama<br><b>🌍Geolocation: </b> 26.236150.5831<br><b>🎯IP: </b> 88.201.63.20<br><b>📱Android version: </b> 4.3<br><b>📱Device brand: </b> samsung<br><b>📱Device model: </b> GT-I9505<br><b>🗺️Region: </b> Al Manamah<br><b>🗾A country: </b> BH<br><br><b>📩Email: </b> <code>redevils11@gmail.com</code><br><b>🇦🇺Language: </b> ar_AEen_GB<br><b>🎯IP: </b> 10.199.189.250<br><b>📱Android version: </b> 4.3<br><b>📱Device brand: </b> samsung<br><b>📱Device model: </b> GT-I9505<br><br></div>
+</div>
+<div id='p21' class='block'>
+<div class='block-title'><b>✅VK 2012</b></div>
+<div class='block-text'><br>In 2012, the Russian social networking site VKontakte was hacked. 100 million accounts were exposed. The data leaked online in June 2016 and included names, phone numbers, emails and passwords in clear text.<br><br><b>📩Email: </b> <code>Redevils13@rambler.ru</code><br><b>🔑Password: </b> <code>221962</code><br><br><b>📩Email: </b> <code>shinkarom@gmail.com</code><br><b>🔑Password: </b> REdEViLS<br><br><b>📩Email: </b> <code>trane_danil@mail.ru</code><br><b>🔑Password: </b> redevils<br><br><b>🔐Encrypted password: </b> <code>8908275107*</code><br><b>🎂Date of Birth: </b> ..<br><b>🆔VK ID: </b> https://vk.com/id16415104<br><b>👤Full name: </b> <code>redevils1@rambler.ru Саня New York</code><br><br><b>📩Email: </b> <code>kennyyaw@gmail.com</code><br><b>🔑Password: </b> redevils<br><b>📞Telephone: </b> 0<br><b>🆔VK ID: </b> https://vk.com/id59467669<br><b>👤Name: </b> Kenny<br><b>👤Surname: </b> Yaw<br><br></div>
+</div>
+<div id='p22' class='block'>
+<div class='block-title'><b>🛍︎Ga$$Pacc</b></div>
+<div class='block-text'><br>In 2020, a set of decrypted databases containing 580 million emails and passwords was made publicly available. The data was obtained from 243 different leaks and contained only emails and unencrypted passwords to them.<br><br><b>📩Email: </b> <code>redevils2005@libero.it</code><br><b>🔑Password: </b> bardakaa<br><b>🌐Leak site: </b> ForumCommunity.net<br><br><b>📩Email: </b> <code>redevils627@yahoo.com</code><br><b>🔑Password: </b> mourinho<br><b>🌐Leak site: </b> Yahoo.com<br><br><b>📩Email: </b> <code>redevils30@hotmail.com</code><br><b>🔑Password: </b> kunaal12<br><b>🌐Leak site: </b> myfitnesspal_emailpass_50<br><br><b>📩Email: </b> <code>redevils83@yahoo.com.sg</code><br><b>🔑Password: </b> beachboy<br><b>🌐Leak site: </b> Yahoo.com<br><br><b>📩Email: </b> <code>redevils33@yahoo.com</code><br><b>🔑Password: </b> blood33<br><b>🌐Leak site: </b> Yahoo.com<br><br></div>
+</div>
+<div id='p23' class='block'>
+<div class='block-title'><b>👫JustDate</b></div>
+<div class='block-text'><br>The alleged hack of the dating website Justdate.com hit the internet in September 2016. It included more than 24 million records: email addresses, dates of birth and physical location. Most likely, the data was obtained from another source.<br><br><b>📩Email: </b> <code>redevils77@aim.com</code><br><b>🎂Date of Birth: </b> <code>1992-01-01</code><br><b>🎯Country IP: </b> US<br><b>🏤Postal code: </b> 18014<br><b>🗾Code of the country: </b> US<br><br><b>📩Email: </b> <code>redevilsfan12@aol.com</code><br><b>🎂Date of Birth: </b> <code>1992-12-17</code><br><b>🎯Country IP: </b> US<br><b>🏤Postal code: </b> 27520<br><b>🗾Code of the country: </b> US<br><br><b>📩Email: </b> <code>redevils1226@aol.com</code><br><b>🎂Date of Birth: </b> <code>1993-07-03</code><br><b>🎯Country IP: </b> US<br><b>🏤Postal code: </b> 44444<br><b>🗾Code of the country: </b> US<br><br></div>
+</div>
+<div id='p24' class='block'>
+<div class='block-title'><b>💽Last.fm</b></div>
+<div class='block-text'><br>In March 2012, music site Last.fm was hacked and 43 million MD5 emails and passwords were exposed. The site learned about the incident immediately, but hid it and the extent of the leak was not known until September 2016.<br><br><b>🔑Password: </b> redevils<br><b>👤Nick: </b> Trinitylight<br><br><b>🔑Password: </b> redevils<br><b>👤Nick: </b> gururaj0007<br><br><b>📩Email: </b> <code>kennyyaw@gmail.com</code><br><b>🔐Encrypted password: </b> 1267acb3a71ff45565acd6e363466012<br><b>📆Registration date: </b> 2008-02-25 18:00:21<br><b>🌐Link: </b> http://www.last.fm/<br><b>👤Nick: </b> redevils18<br><br><b>📩Email: </b> <code>redevils-vlad@mail.ru</code><br><b>🔐Encrypted password: </b> 26984c554d93877302cd8fd3a24f8024<br><b>📆Registration date: </b> 2010-07-06 11:42:14<br><b>🌐Link: </b> http://www.lastfm.ru/<br><b>👤Nick: </b> WazzaUnited<br><br></div>
+</div>
+<div id='p25' class='block'>
+<div class='block-title'><b>🍏YouNow</b></div>
+<div class='block-text'><br>In February 2019, data from the YouNow live streaming service appeared for sale on the darknet. The affected data included 18 million unique email addresses, as well as IP addresses, usernames and links to social media profiles. Since authentication is done through social networks, there were no passwords.<br><br><b>📩Email: </b> <code>redevils1820@gmail.com</code><br><b>👤Name: </b> Redick<br><b>👤Nick: </b> RedickDevils<br><b>👤Surname: </b> Devils<br><br><b>📩Email: </b> <code>redevils2001@gmail.com</code><br><b>🎯IP: </b> ""98.30.21.154"<br><b>👤Name: </b> Malcolm<br><b>👤Nick: </b> redevils2001<br><b>👤Surname: </b> Williams<br><br><b>📩Email: </b> <code>redevilseyes@gmail.com</code><br><b>🎯IP: </b> ""2.49.184.110"<br><b>👤Name: </b> doctor<br><b>👤Nick: </b> redevilseyes<br><b>👤Surname: </b> jack<br><br></div>
+</div>
+<div id='p26' class='block'>
+<div class='block-title'><b>🕵️‍BreachedForum Combolists</b></div>
+<div class='block-text'><br>Breached.vc is the most famous site for publishing various leaks. This database contains all files from the “Combolists” section, downloaded on 02/22/2023. This section had 2200 databases containing 170GB of data (5 billion rows). After deduplication and removal of rows from the collections, only 770 million remained. The data contains only emails and passwords.<br><br><b>📩Email: </b> <code>redevils627@yahoo.com</code><br><b>🔑Password: </b> mourinho!<br><br><b>📩Email: </b> <code>redevils25@yahoo.co.jp</code><br><b>🔑Password: </b> united<br><br><b>📩Email: </b> <code>redevils3mu@gmail.com</code><br><b>🔑Password: </b> <code>2514251499</code><br><br><b>📩Email: </b> <code>redevils50n5@yahoo.com</code><br><b>🔑Password: </b> dreams<br><br></div>
+</div>
+<div id='p27' class='block'>
+<div class='block-title'><b>💲JD.com</b></div>
+<div class='block-text'><br>In 2013 (the exact date is unknown), a leak occurred in the Chinese e-commerce service JD, revealing 13 GB of data containing 77 million unique emails and extensive user data.<br><br><b>📩Email: </b> <code>wbgzm@163.com</code><br><b>🔐Encrypted password: </b> 12fa0ef0d8ff9566f16bb1d0950628557a79889b<br><b>👤Nick: </b> Redevils<br><br><b>📩Email: </b> <code>redevilstar@gmail.com</code><br><b>🔐Encrypted password: </b> 8b3a8c2f5aff0c2f920e2e815ff54a0515eef1fe<br><b>👤Nick: </b> redevilstar<br><br><b>📩Email: </b> <code>524600046@qq.com</code><br><b>🔐Encrypted password: </b> 4bd0bb8d119a469b284a91ce9b23bfaf91e68fda<br><b>📞Telephone: </b> <code>07348513828</code><br><b>📞Telephone: </b> <code>13787453532</code><br><b>👤Full name: </b> 曹蔚<br><b>👤Nick: </b> redevilsa<br><br></div>
+</div>
+<div id='p28' class='block'>
+<div class='block-title'><b>💼Modern Business Solutions</b></div>
+<div class='block-text'><br>In October 2016, a large Mongo database file containing tens of millions of accounts was published by Twitter. The database contained more than 58 million unique emails, as well as IP addresses, names, home addresses, gender, positions, dates of birth and telephone numbers. The data is attributed to Modern Business Solutions, a company that provides data storage and database hosting solutions.<br><br><b>📩Email: </b> <code>redevils10@icloud.com</code><br><b>📆Registration date: </b> 2016-07-15T19:26:11.784Z<br><b>🏘️Address: </b> 26250 DRESCHFIELD AVE<br><b>🇺🇸State: </b> MI<br><b>🌃City: </b> GROSSE ILE<br><b>🎯IP: </b> 96.27.84.194<br><b>🏤Postal code: </b> 48138<br><b>👤Name: </b> KARAR<br><b>👤Surname: </b> AL-REKABI<br><br></div>
+</div>
+<div id='p29' class='block'>
+<div class='block-title'><b>🗃️Collection #2</b></div>
+<div class='block-text'><br>In January 2019, 5 collections appeared on a popular hacker forum, representing a combination of data from many other leaks. This is the second collection, it was the largest of all and contained 20 thousand files with a total size of 526 GB. These files contained 15.8 billion lines with emails and passwords, but there were only 3.2 billion unique pairs.<br><br><b>📩Email: </b> <code>redevils1@rambler.ru</code><br><b>🔑Password: </b> ds2826461<br><br><b>📩Email: </b> <code>redevils2008@rambler.ru</code><br><b>🔑Password: </b> <code>381010</code><br><br><b>📩Email: </b> <code>redevils21@hotmail.com</code><br><b>🔑Password: </b> vicenoba<br><br><b>📩Email: </b> <code>redevils61@tiscali.it</code><br><b>🔑Password: </b> firefighter_scotty<br><br></div>
+</div>
+<div id='p30' class='block'>
+<div class='block-title'><b>🪖VNG</b></div>
+<div class='block-text'><br>In April 2018, news broke of a data breach at Vietnamese company VNG after data was discovered to be traded on a popular hacker forum where it was widely shared. The leak occurred in May 2015 and involved more than 16.3 million customers. The data contained names, dates of birth, gender, home addresses, unsalted MD5 hashes, and 25 million unique email addresses.<br><br><b>📩Email: </b> <code>levanguong.121@gmail.com</code><br><b>🔐Encrypted password: </b> D9C73ABFB7F1577AF57B82611746C706<br><b>📆Registration date: </b> 2012-10-27 12:45:06.667<br><b>🎂Date of Birth: </b> 1990-01-12.0<br><b>🏘️Address: </b> Thanh Hoa<br><b>🎯IP: </b> 123.27.244.12<br><b>👤Full name: </b> le van guong<br><b>👤Nick: </b> redevils121<br><b>🚻Floor: </b> true<br><br></div>
+</div>
+<div id='p31' class='block'>
+<div class='block-title'><b>📁cBANK</b></div>
+<div class='block-text'><br>In 2022, a private combo player containing 400 million emails and passwords was sold online. There were 260 million unique lines. The Kombolist was sold for $650, but now it is available to everyone. To increase the uniqueness of the data, sellers changed the case of some passwords and diluted the data with generated strings. Despite the title, this collection is not related to the March 2022 central bank leak.<br><br><b>📩Email: </b> <code>redevils25@free.fr</code><br><b>🔑Password: </b> UNITED<br><br><b>📩Email: </b> <code>redevils7.amit@gmail.com</code><br><b>🔑Password: </b> <code>9860533611</code><br><br><b>📩Email: </b> <code>redevils4118@netscape.net</code><br><b>🔑Password: </b> rmadrid4118<br><br></div>
+</div>
+<div id='p32' class='block'>
+<div class='block-title'><b>💔AshleyMadison</b></div>
+<div class='block-text'><br>In July 2015, adultery website Ashley Madison suffered a major data breach. The attackers threatened the site with complete disclosure of the database if the service was not closed. The database contained more than 30 million unique email addresses and detailed user data. However, in the public domain there is only a greatly reduced version of the database, containing only names and passwords in the form of bcrypt hashes.<br><br><b>🔐Encrypted password: </b> $2a$12$Zn1cO0P.cevuIlrBWKoY9ezu8TYepdLox41TygunpiHSsQD3jAHcK<br><b>👤Nick: </b> redevils57<br><br><b>🔐Encrypted password: </b> $2a$12$RIes83eZO88WKB4A3E7GN.iX5DQ/UJ8vt5W20NKDxk67l.128dHC2<br><b>👤Nick: </b> redevils69<br><br></div>
+</div>
+<div id='p33' class='block'>
+<div class='block-title'><b>🌄TeraBase64</b></div>
+<div class='block-text'><br>A huge collection of files published in February 2020 by a person with the handle @HTTSMVKCOM. It contained 3.2 billion lines of plain text emails and passwords, but only 1.28 billion unique lines. All this data was most likely obtained from many other leaks.<br><br><b>📩Email: </b> <code>redevils666@yahoo.com</code><br><b>🔑Password: </b> p1p1t1<br><br><b>📩Email: </b> <code>redevils77@gmail.com</code><br><b>🔑Password: </b> ariana<br><br><b>📩Email: </b> <code>redevils6519@yahoo.com</code><br><b>🔑Password: </b> Whs19656<br><br><b>📩Email: </b> <code>redevils77@hotmail.com</code><br><b>🔑Password: </b> sandra11<br><br><b>📩Email: </b> <code>redevils2009@gmail.com</code><br><b>🔑Password: </b> pylirabi<br><br></div>
+</div>
+<div id='p34' class='block'>
+<div class='block-title'><b>📰Ngs.ru</b></div>
+<div class='block-text'><br>In March 2022, the Russian news site Ngs.ru was subjected to a large-scale DDOS attack for several days. At the same time, news appeared about a vulnerability found by attackers. Using it, they downloaded and then published the data of 18 million users. The leak included emails, names, IP addresses and passwords as MD5 hashes with a static salt.<br><br><b>📩Email: </b> <code>redevils706@e1.ru</code><br><b>🔐Encrypted password: </b> 21473661630b2ef48147864658dcf33f<br><b>📆Registration date: </b> 2012-11-03 17:04:45<br><b>📆Last Activity: </b> 2013-07-26 07:05:52<br><b>👤Full name: </b> <code>E1: redevils706@e1.ru</code><br><b>👤Nick: </b> <code>redevils706@e1.ru</code><br><br></div>
+</div>
+<div id='p35' class='block'>
+<div class='block-title'><b>🦴Wishbone 2020</b></div>
+<div class='block-text'><br>In January 2020, the “anything comparison” mobile app Wishbone was affected. This is the second app data leak, the first was in 2016. The published data included nearly 10 million unique email addresses, passwords, names, phone numbers, geographic locations and other personal user attributes. Passwords were stored as MD5 hashes without salt.<br><br><b>📩Email: </b> <code>redevilss@icloud.com</code><br><b>🔐Encrypted password: </b> 238d632197f8a5cad498c35e39d62e4d<br><b>🎂Date of Birth: </b> <code>0000-00-00</code><br><b>⌚Timezone: </b> America/New_York<br><b>👤Full name: </b> NULL<br><b>👤Nick: </b> crazyelephant2233<br><b>🗾A country: </b> US<br><b>🚻Floor: </b> NULL<br><br></div>
+</div>
+<div id='p36' class='block'>
+<div class='block-title'><b>🎭DonJuji</b></div>
+<div class='block-text'><br>On February 7, 2023, a hacker under the pseudonym DonJuji made publicly available all the databases he had ever hacked. He said that this was due to the fact that he was changing his field of activity. In total, he published more than 2,000 databases with a total size of 105 gigabytes, mainly in the form of SQL dumps. The data contained more than 150 million emails and related information.<br><br><b>📩Email: </b> <code>redevils236.ak@gmail.com</code><br><b>💾Data: </b> INSERT INTO pre_ucenter_members VALUES ('1675052','','e8fcf1d246c2d1fc76408ccd5b5e2216','','8f332a5ea4139a289c79cd8bda44539b','','88.168.1<br><b>🗂️Leak base: </b> ggcorp<br><br></div>
+</div>
+<div id='p37' class='block'>
+<div class='block-title'><b>🪐LovePlanet</b></div>
+<div class='block-text'><br>Around January 2015, the Russian dating site LovePlanet suffered a leak that affected 20 million users. The breach resulted in the disclosure of usernames, emails and passwords stored without encryption. The site was allegedly hacked by GnosticPlayers.<br><br><b>📩Email: </b> <code>astarial@football.ua</code><br><b>🔑Password: </b> redevils<br><b>👤Nick: </b> astarial<br><br><b>📩Email: </b> <code>cjuga@mail.ru</code><br><b>🔑Password: </b> reDevils prof_root2.sql.txt<br><b>👤Nick: </b> redevils prof_root2.sql.txt<br><br><b>📩Email: </b> <code>Redevils13@rambler.ru</code><br><b>🔑Password: </b> <code>221962</code><br><b>👤Nick: </b> 13lucefer13<br><br></div>
+</div>
+<div id='p38' class='block'>
+<div class='block-title'><b>👓Luxottica</b></div>
+<div class='block-text'><br>Sometime in November 2022, the “leader” in premium, luxury and sports eyewear with over 7,400 stores in North America suffered a data breach. This revealed email addresses, phone numbers, dates of birth, home addresses and full names of customers of the Luxottica brand. The leak occurred due to a third party exposing data through a publicly accessible storage container.<br><br><b>📩Email: </b> <code>REDEVILS16@YAHOO.COM</code><br><b>📞Telephone: </b> <code>8472126243</code><br><b>🏘️Address: </b> 321 LATROBE AVE<br><b>🇺🇸State: </b> IL<br><b>🌃City: </b> NORTHFIELD<br><b>👤Name: </b> Ann<br><b>👤Surname: </b> Beirne<br><br></div>
+</div>
+<div id='p39' class='block'>
+<div class='block-title'><b>📱IPMart</b></div>
+<div class='block-text'><br>In 2015, iPmart (now known as Mobi NUKE) was hacked and the data of 2.4 million forum members was stolen. Including IP, dates of birth and passwords in the form of illiterately salted hashes.<br><br><b>📩Email: </b> <code>redevils18@yahoo.com</code><br><b>🔐Encrypted password: </b> 13a752034c1739c9145c284a6636a81f<br><b>🍚Salt: </b> Ow;0)**~wGp9+OrWi9eZ..hVGxq}YG<br><b>🎯IP: </b> 175.142.175.70<br><b>👤Nick: </b> redevils0886<br><br><b>📩Email: </b> <code>redevils83@yahoo.com.sg</code><br><b>🔐Encrypted password: </b> 6bb790dc9f1f3786ff2b16cba7eb5daf<br><b>🍚Salt: </b> QYE<br><b>🎯IP: </b> 202.79.213.202<br><b>👤Nick: </b> eugene1983<br><br></div>
+</div>
+<div id='p40' class='block'>
+<div class='block-title'><b>🧳Exploit.In</b></div>
+<div class='block-text'><br>In late 2016, a huge list of email/password pairs appeared in the Exploit.In leak. The list contained 593 million unique email addresses and was used for “credential stuffing.”<br><br><b>📩Email: </b> <code>redevils666@hotmail.com</code><br><b>🔑Password: </b> barcelona1<br><br><b>📩Email: </b> <code>redevils6519@yahoo.com</code><br><b>🔑Password: </b> whs1965<br><br><b>📩Email: </b> <code>redevils1@rambler.ru</code><br><b>🔑Password: </b> ds2826461<br><br><b>📩Email: </b> <code>redevils2hs@live.co.uk</code><br><b>🔑Password: </b> 2hscleric<br><br><b>📩Email: </b> <code>redevils2118@netscape.net</code><br><b>🔑Password: </b> rmadrid<br><br></div>
+</div>
+<div id='p41' class='block'>
+<div class='block-title'><b>🎮LeagueSpy</b></div>
+<div class='block-text'><br>In December 2020, the sports website LeagueSpy suffered a data leak that affected 159 thousand members. The breach resulted in the disclosure of data including email addresses, IP addresses, usernames and passwords stored as hashes by phpBB.<br><br><b>📩Email: </b> <code>redevils-vlad@mail.ru</code><br><b>🔐Encrypted password: </b> $H$9pPvgvhEXPMCZOdolsm9AIcSJ5ZCWq0<br><b>📆Last Activity: </b> 05.02.2016 12:23:31<br><b>📆Registration date: </b> 24.08.2013 09:47:06<br><b>⌚Timezone: </b> 2.00<br><b>🇦🇺Language: </b> ru<br><b>🎯IP: </b> 149.126.78.33<br><b>👤Nick: </b> Wazza<br><b>📇Number of publications: </b> 0<br><br></div>
+</div>
+<div id='p42' class='block'>
+<div class='block-title'><b>📱HiAPK</b></div>
+<div class='block-text'><br>It is alleged that around 2014 there was a leak in the Chinese Android store known as HIAPK. It affected 138 million subscribers and revealed emails, names and passwords in the form of salted MD5 hashes.<br><br><b>📩Email: </b> <code>redevilstar@gmail.com</code><br><b>🔐Encrypted password: </b> 6073ae83c1931ac8dbd0d4b417ba42fd<br><b>🍚Salt: </b> fe6dc1<br><br><b>📩Email: </b> <code>redevilstar@gmail.com</code><br><b>🔑Password: </b> ferrari<br><br><b>📩Email: </b> <code>redevilstar@gmail.com</code><br><b>🔑Password: </b> Ferrari248<br><br><b>📩Email: </b> <code>redevilstar@gmail.com</code><br><b>🔑Password: </b> redevilstar<br><br></div>
+</div>
+<div id='p43' class='block'>
+<div class='block-title'><b>👙Fling</b></div>
+<div class='block-text'><br>In 2011, the adult social network Fling was hacked. 40 million accounts were exposed. The leak included personal data, as well as email addresses and passwords stored in plain text.<br><br><b>📩Email: </b> <code>rosssmith_75@hotmail.com</code><br><b>🔑Password: </b> redevils1<br><b>📆release date: </b> 2007-09-13 19:50:39<br><b>📆Registration date: </b> 2007-09-13 19:47:56<br><b>🎂Date of Birth: </b> <code>1987-10-12</code><br><b>🎯IP: </b> 75.104.96.59<br><b>👤Nick: </b> pookyman<br><b>🚻Floor: </b> MAN<br><b>🤔Interests: </b> FETISHGROUPSEXSEXUAL RELATIONSONLINE FLIRTINGOTHER<br><b>🧠Interested: </b> WOMAN<br><br></div>
+</div>
+<div id='p44' class='block'>
+<div class='block-title'><b>🪬MIX Database</b></div>
+<div class='block-text'><br>In May 2022, a collection containing 464 million emails and plain text passwords obtained from various leaks appeared on a hacker forum.<br><br><b>📩Email: </b> <code>redevils66@aim.com</code><br><b>🔑Password: </b> jourdan10<br><br><b>📩Email: </b> <code>redevils33@yahoo.com</code><br><b>🔑Password: </b> blood33<br><br><b>📩Email: </b> <code>redevils25@free.fr</code><br><b>🔑Password: </b> UNITED<br><br><b>📩Email: </b> <code>redevils4118@netscape.net</code><br><b>🔑Password: </b> rmadrid4118<br><br><b>📩Email: </b> <code>redevils7.amit@yahoo.com</code><br><b>🔑Password: </b> <code>98605336</code><br><br></div>
+</div>
+<div id='p45' class='block'>
+<div class='block-title'><b>🦸‍Heroes of Newerth</b></div>
+<div class='block-text'><br>In December 2012, an online multiplayer game known as Heroes of Newerth was hacked. More than 8 million accounts were extracted from the system. The data included usernames, email addresses and passwords, but no publicly available passwords currently exist.<br><br><b>📩Email: </b> <code>redevils15@yahoo.com</code><br><b>🍚Salt: </b> G+p<br><b>👤Nick: </b> redevils15<br><br><b>📩Email: </b> <code>redevils95@yahoo.com</code><br><b>🍚Salt: </b> Oo;<br><b>👤Nick: </b> redevils95<br><br><b>📩Email: </b> <code>RedEvils94@yahoo.com</code><br><b>🍚Salt: </b> HoD<br><b>👤Nick: </b> MinHo94<br><br></div>
+</div>
+<div id='p46' class='block'>
+<div class='block-title'><b>💬NNM-club.ru</b></div>
+<div class='block-text'><br>This is one of the most popular Russian torrent trackers. It was hacked in September 2013, affecting nearly 3.5 million users. Emails, nicknames, IP addresses and passwords in the form of MD5 hashes were made publicly available.<br><br><b>📩Email: </b> <code>Oleg02121993@yandex.ru</code><br><b>🔐Encrypted password: </b> 1267acb3a71ff45565acd6e363466012<br><b>📆Registration date: </b> 09.07.2012 09:02:13<br><b>📆Last Activity: </b> 09.07.2012 09:05:26<br><b>⌚Timezone: </b> 4.00<br><b>🎯IP: </b> b0d401c4<br><b>👤Nick: </b> redevils0212<br><b>📇Number of publications: </b> 0<br><br></div>
+</div>
+<div id='p47' class='block'>
+<div class='block-title'><b>🧕Iran Telegram</b></div>
+<div class='block-text'><br>In the spring of 2022, a database of Telegram users from Iran appeared online. It contained 42 million unique entries, likely obtained through scraping. Data dates back to early 2020. The database contains telephone numbers, telegram IDs, specified names, surnames and usernames, as well as the dates of collection of this information.<br><br><b>📞Telephone: </b> <code>989226575619</code><br><b>📆date: </b> 2020-01-26T14:23:03.316Z<br><b>✈TelegramID: </b> <code>725782597</code><br><b>👤Name: </b> آهو<br><b>👤Nick: </b> redevils3283634<br><b>👤Surname: </b> کوشای<br><br></div>
+</div>
+<div id='p48' class='block'>
+<div class='block-title'><b>🗃️Collection #3</b></div>
+<div class='block-text'><br>In January 2019, 5 collections appeared on a popular hacker forum, representing a combination of data from many other leaks. The third collection was the smallest of all. It contained 20 thousand files with a total size of 37 GB. These files contained about a billion lines with emails, passwords, nicknames and IP addresses. Some of the passwords were hashed. There were only 300 million unique strings.<br><br><b>📩Email: </b> <code>redevils666@yahoo.com</code><br><b>🔑Password: </b> p1p1t1<br><b>🎯IP: </b> 202.70.61.14<br><b>👤Nick: </b> delared<br><br></div>
+</div>
+<div id='p49' class='block'>
+<div class='block-title'><b>🪩Gfan</b></div>
+<div class='block-text'><br>In October 2016, data obtained from the Chinese website GFAN surfaced containing 22.5 million accounts. The data contains email addresses, IP addresses, usernames, and salted and hashed passwords.<br><br><b>📩Email: </b> <code>redjcz@163.com</code><br><b>🔐Encrypted password: </b> 3284a994424eb995efcffb806b8b0a32:669aa9<br><b>🎯IP: </b> 58.61.28.228<br><b>👤Nick: </b> redevils<br><br><b>📩Email: </b> <code>redevilstar@gmail.com</code><br><b>🔐Encrypted password: </b> 1800d9d3e27a5a7d3203f817fb981d5d:592758<br><b>🎯IP: </b> 1.204.132.155<br><b>👤Nick: </b> redevilstar<br><br></div>
+</div>
+<div id='p50' class='block'>
+<div class='block-title'><b>☄MySpace</b></div>
+<div class='block-text'><br>Around 2008, MySpace suffered a data breach that exposed nearly 360 million accounts. In May 2016, the data was offered for sale on the dark market website "Real Deal" and included email addresses, usernames, and SHA1 hashes of the first 10 characters of the password, converted to lowercase and stored without salt. The exact date of the hack is unknown.<br><br><b>📩Email: </b> <code>redevils2k7-gangster@hotmail.com</code><br><b>🔐Encrypted password: </b> ceaf2e670b916bd4115f62117771325f0b4e4010<br><b>👤Nick: </b> <code>188540967</code><br><br></div>
+</div>
+<div id='p51' class='block'>
+<div class='block-title'><b>🖼500px</b></div>
+<div class='block-text'><br>In mid-2018, the online photography community 500px suffered a data breach. The incident exposed nearly 15 million unique email addresses. The data also included usernames, gender, dates of birth, and MD5 or bcrypt password hash.<br><br><b>📩Email: </b> <code>redevils_rocks@yahoo.com</code><br><b>🔐Encrypted password: </b> None<br><b>🎂Date of Birth: </b> <code>1988-02-29</code><br><b>🌃City: </b> Kathmandu<br><b>🍚Salt: </b> None<br><b>👤Name: </b> Aakash<br><b>👤Nick: </b> AakashStha<br><b>👤Surname: </b> Stha<br><b>🗾A country: </b> Nepal<br><b>🚻Floor: </b> 1<br><br></div>
+</div>
+<div id='p52' class='block'>
+<div class='block-title'><b>💔Mate1</b></div>
+<div class='block-text'><br>In February 2016, a leak occurred on the dating site mate1.com. 27 million subscribers were affected. Data included drug and alcohol addictions, relationships, income levels, and passwords without hashes.<br><br><b>📩Email: </b> <code>sbabineaux99@gmail.com</code><br><b>🔑Password: </b> redevils14<br><br><b>📩Email: </b> <code>hagler2000@hotmail.com</code><br><b>🔑Password: </b> manuntd25<br><b>🎂Date of Birth: </b> <code>1976-01-24</code><br><b>👤Nick: </b> redevils1<br><br><b>📩Email: </b> <code>rosssmith_75@yahoo.com</code><br><b>🔑Password: </b> redevils<br><br></div>
+</div>
+<div id='p53' class='block'>
+<div class='block-title'><b>🪔Wattpad</b></div>
+<div class='block-text'><br>In June 2020, user story site Wattpad suffered a leak that exposed 270 million records. Personal information was exposed: names, emails, IP, gender, dates of birth and passwords in the form of bcrypt hashes.<br><br><b>📩Email: </b> <code>Sanditheatre@gmail.com</code><br><b>🔐Encrypted password: </b> b379a84ad8fbfab8c91ebb9f9350942de3fbd03220c9de2700f5982b6d0dafb2<br><b>📆date: </b> 2011-05-04 17:18:20<br><b>🎂Date of Birth: </b> <code>1982-10-12</code><br><b>🎯IP: </b> 64.255.164.112<br><b>👤Nick: </b> Redevils<br><b>🗾A country: </b> US<br><br></div>
+</div>
+<div id='p54' class='block'>
+<div class='block-title'><b>🏢DailyMotion</b></div>
+<div class='block-text'><br>In October 2016, video sharing platform Dailymotion suffered a data breach. The attack exposed 85 million user accounts and included email addresses, names and bcrypt password hashes.<br><br><b>📩Email: </b> <code>redsteve1@hotmail.com</code><br><b>👤Nick: </b> redevils11<br><br><b>📩Email: </b> <code>kennyyaw@gmail.com</code><br><b>👤Nick: </b> redevils18<br><br><b>📩Email: </b> <code>redevils0072000@yahoo.fr</code><br><b>👤Nick: </b> Redevils0072000<br><br><b>📩Email: </b> <code>redevils00@yahoo.com</code><br><b>👤Nick: </b> redevils00<br><br></div>
+</div>
+<div id='p55' class='block'>
+<div class='block-title'><b>🗄464 Millions MIX Database</b></div>
+<div class='block-text'><br>Huge collection published May 2022. Contains 464 million emails and associated passwords.<br><br><b>📩Email: </b> <code>redevils4118@netscape.net</code><br><b>🔑Password: </b> rmadrid4118<br><br><b>📩Email: </b> <code>redevils25@free.fr</code><br><b>🔑Password: </b> united<br><br><b>📩Email: </b> <code>redevils61@tiscali.it</code><br><b>🔑Password: </b> ducati<br><br><b>📩Email: </b> <code>redevils25@free.fr</code><br><b>🔑Password: </b> UNITED<br><br><b>📩Email: </b> <code>redevils659@yahoo.com</code><br><b>🔑Password: </b> whs965<br><br></div>
+</div>
+<div id='p56' class='block'>
+<div class='block-title'><b>📸123RF</b></div>
+<div class='block-text'><br>In March 2020, stock photo site 123RF suffered a data breach that affected more than 8 million subscribers and was subsequently sold online. The leak included email, IP, physical addresses, names, phone numbers and passwords as MD5 hashes.<br><br><b>📩Email: </b> <code>redevilsyan@gmail.com</code><br><b>🔐Encrypted password: </b> b87b77941f3418efb441ec52375c1593<br><b>📞Telephone: </b> <code>548946548</code><br><b>🇦🇺Language: </b> MM<br><b>🎯IP: </b> 203.81.161.156<br><b>👤Name: </b> fdfjkj<br><b>👤Surname: </b> fjdkfjkdlfj<br><br></div>
+</div>
+<div id='p57' class='block'>
+<div class='block-title'><b>🪅GGCorp</b></div>
+<div class='block-text'><br>In August 2022, the MMORPG website GGCorp suffered a data breach that exposed nearly 2.4 million unique email addresses. The breach included usernames, email addresses, IP addresses and passwords in the form of salted MD5 hashes.<br><br><b>📩Email: </b> <code>redevils236.ak@gmail.com</code><br><b>🔐Encrypted password: </b> e8fcf1d246c2d1fc76408ccd5b5e2216<br><b>📆Registration date: </b> 25.12.2014 18:11:08<br><b>🍚Salt: </b> cadeb8<br><b>🎯IP: </b> 88.168.177.153<br><b>👤Nick: </b> <code>redevils236.ak@gmail.com</code><br><br></div>
+</div>
+<div id='p58' class='block'>
+<div class='block-title'><b>🗂Nitro</b></div>
+<div class='block-text'><br>In September 2020, the Nitro PDF service suffered a massive data breach. More than 70 million unique email addresses, names, bcrypt passwords, and converted file headers were exposed.<br><br><b>📩Email: </b> <code>redevils10@naver.com</code><br><b>📆Registration date: </b> 2016-01-26 07:39:44.754<br><br><b>📩Email: </b> <code>redevils96@gmail.com</code><br><b>📆Registration date: </b> 2016-11-03 13:18:52.537<br><br><b>📩Email: </b> <code>redevils627@yahoo.com</code><br><b>📆Registration date: </b> 2017-04-18 05:42:24.404<br><br></div>
+</div>
+<div id='p59' class='block'>
+<div class='block-title'><b>🐕Zynga</b></div>
+<div class='block-text'><br>In September 2019, game developer Zynga (creator of Words with Friends) suffered a leak. 173 million unique emails were exposed, as well as usernames and passwords in the form of salted SHA-1 hashes.<br><br><b>📩Email: </b> <code>hullherd@yahoo.com</code><br><b>🔐Encrypted password: </b> ab99df815b368ca58711f18d381e939aaa8f3a77<br><b>📆Registration date: </b> 2013-12-12 02:42:37<br><b>🍚Salt: </b> 690cd14f2ee937b8ecf2d13c2ac7be2a7fb3f97b<br><b>👤Nick: </b> redevils21<br><b>🤴Status: </b> 2013-12-07 18:52:42<br><br></div>
+</div>
+<div id='p60' class='block'>
+<div class='block-title'><b>🔍Cit0Day</b></div>
+<div class='block-text'><br>Cit0day is a now defunct service for searching emails among various leaks. After its closure in November 2020, a collection of more than 23,000 hacked sites became publicly available. The data was sorted into several dozen categories and contained more than 226 million emails and passwords. Some passwords were protected using hashes.<br><br><b>📩Email: </b> <code>redevils61@tiscali.it</code><br><b>🔑Password: </b> ducati<br><b>🌐Leak site: </b> studiouniversal.it<br><b>📰Category: </b> IT<br><br></div>
+</div>
+<div id='p61' class='block'>
+<div class='block-title'><b>🌳MyHeritage</b></div>
+<div class='block-text'><br>In October 2017, the genealogy site MyHeritage was leaked. This became known 7 months later. More than 92 million customer records were exposed, including email and password hashes with SHA-1 salt.<br><br><b>📩Email: </b> <code>redevils76@cegetel.net</code><br><b>🔑Password: </b> aurelie<br><br><b>📩Email: </b> <code>redevils4life@gmail.com</code><br><b>🔐Encrypted password: </b> c16653d3581af9731c91f96f6855e5b96fcbecb8<br><b>🍚Salt (date of registration): </b> <code>20100209120255</code><br><br></div>
+</div>
+<div id='p62' class='block'>
+<div class='block-title'><b>❓SprashivaiRu</b></div>
+<div class='block-text'><br>In May 2015, Sprashivay.ru reported that 6.7 million user data had been exposed. The site, created for the expression of anonymous opinions, contained emails, dates of birth and other personal information.<br><br><b>📩Email: </b> <code>redevils-vlad@mail.ru</code><br><b>🔑Password: </b> 160595cronaldo<br><b>📆Registration date: </b> 21.08.2012 00:35:03<br><b>🎯IP: </b> 77.244.42.210<br><b>👤Full name: </b> Wazza United<br><b>👤Nick: </b> redevils10<br><b>💸Balance: </b> 0<br><b>🚻Floor: </b> x<br><br></div>
+</div>
+<div id='p63' class='block'>
+<div class='block-title'><b>🛩️UTair</b></div>
+<div class='block-text'><br>At the end of March 2019, the Russian airline UTair suffered a data leak that affected 519 thousand passengers. The leak revealed full names, email addresses, phone numbers, dates of birth and physical addresses.<br><br><b>📩Email: </b> <code>redevils7@yandex.ru</code><br><b>📞Telephone: </b> <code>79999892402</code><br><b>🎂Date of Birth: </b> 24.02.1994<br><b>👤Name: </b> Владимр<br><b>👤Surname: </b> Александрович<br><b>👤Surname: </b> Сорока<br><b>📖Passport ID: </b> <code>4613160100</code><br><br></div>
+</div>
+<div id='p64' class='block'>
+<div class='block-title'><b>🥫Onliner Spambot</b></div>
+<div class='block-text'><br>In August 2017, a spam bot called "Onliner Spambot" was identified by security researcher Benkow mokueq. The malware contained a server component located on an IP address in the Netherlands, which exposed a large number of files containing personal information. It contained 711 million unique emails, many of which also included passwords.<br><br><b>📩Email: </b> <code>redevils.9x@gmail.com</code><br><b>📑Leak file: </b> mailing_list_17mln_CL_bw_4_bw_4_a22.txt<br><br></div>
+</div>
+<div id='p65' class='block'>
+<div class='block-title'><b>🕸️Tunngle</b></div>
+<div class='block-text'><br>Sometime in 2016, the (now defunct) virtual gaming network Tunngle suffered a data leak. The leak resulted in the disclosure of data including usernames, email addresses, IP addresses and passwords in the form of IPB hashes. In total, 8.1 million users were affected.<br><br><b>📩Email: </b> <code>tighrine.yanis@live.fr</code><br><b>🔐Encrypted password: </b> 66efaf8b3e464c35b2e8899e5108b75b<br><b>🍚Salt: </b> 7n$n`<br><b>🎯IP: </b> 78.115.0.236<br><b>👤Nick: </b> Redevils83<br><br></div>
+</div>
+<div id='p66' class='block'>
+<div class='block-title'><b>🕵️‍CrimeAgency</b></div>
+<div class='block-text'><br>In January 2016, a large number of vBulletin forums were compromised by an entity known as CrimeAgency. In total, data from 140 forums were extracted and then disseminated. The data included usernames, email addresses, and passwords, most commonly hashed using salted MD5.<br><br><b>📩Email: </b> <code>redevils14@hotmail.com</code><br><b>🔑Password: </b> 5c35be3f6e4565671247df55b0f3dcfa<br><b>🍚Salt: </b> zMOb+qC+!v0Vc~Pa>E?kz3[zG5{Q*x9<br><b>👤Nick: </b> mggardner<br><br></div>
+</div>
+<div id='p67' class='block'>
+<div class='block-title'><b>🔐LeakBase Collection</b></div>
+<div class='block-text'><br>Leakbase.cc is one of the sites that publish various leaks. This database contains all leaks from the “Mixed Database” section on this site, containing emails and passwords. There were 50GB of files (1.5 billion rows) in this partition. After deduplication and removal of rows from the collections, only 210 million remained. The data was downloaded in early 2023.<br><br><b>📩Email: </b> <code>redevils7777@bk.ru</code><br><b>🔑Password: </b> tanya1967<br><br></div>
+</div>
+<div id='p68' class='block'>
+<div class='block-title'><b>💳Neteller</b></div>
+<div class='block-text'><br>In May 2010, the Neteller e-wallet service suffered from a data leak that affected more than 3.6 million customers. The leak was not discovered until October 2015 and involved names, email addresses, home addresses and account balances.<br><br><b>📩Email: </b> <code>redevilsn1@hotmail.com</code><br><b>🎂Date of Birth: </b> 26-Apr-1969<br><b>☄Prefix: </b> Mrs.<br><b>🎯IP: </b> 86.131.49.187<br><b>👤Name: </b> Susan<br><b>👤Surname: </b> WILLIAMS<br><b>👤Surname: </b> Williams<br><br></div>
+</div>
+<div id='p69' class='block'>
+<div class='block-title'><b>🛸DNS (2022)</b></div>
+<div class='block-text'><br>On September 19, 2022, a leak occurred on the website dns-shop.ru, affecting 16 million users. It is alleged that it was hacked by the pro-Ukrainian NLB team. Emails, full names and telephone numbers were revealed.<br><br><b>📩Email: </b> <code>redevils77@gmail.com</code><br><b>📞Telephone: </b> <code>79114115466</code><br><b>📆Last Activity: </b> 2022-07-06 15:29:48<br><b>📆Registration date: </b> 2017-01-08 02:03:08<br><b>👤Nick: </b> Пришелец-IO2461<br><br></div>
+</div>
+<div id='p70' class='block'>
+<div class='block-title'><b>🛴Whoosh-bike</b></div>
+<div class='block-text'><br>In November 2022, the Russian scooter rental service Whoosh suffered from a data leak. The published database contains 7.23 million records, including emails, phone numbers and usernames. The leak also contained information about the presence/absence of a bank card.<br><br><b>📩Email: </b> <code>redevils7@yandex.ru</code><br><b>📞Telephone: </b> <code>79999892402</code><br><b>👤Nick: </b> Владимир<br><b>💳Availability of a card: </b> True<br><br></div>
+</div>
+<div id='p71' class='block'>
+<div class='block-title'><b>📨Rambler</b></div>
+<div class='block-text'><br>At the end of 2016, a data dump from Rambler, sometimes called the “Russian Yahoo,” became publicly available. The leak contained 100 million accounts. It included email and simple text passwords. According to Rambler, the data is dated March 2014.<br><br><b>📩Email: </b> <code>redevils2008@rambler.ru</code><br><b>🔑Password: </b> <code>381010</code><br><br><b>📩Email: </b> <code>redevils30@rambler.ru</code><br><b>🔑Password: </b> 30dfyz436<br><br></div>
+</div>
+<div id='p72' class='block'>
+<div class='block-title'><b>👥ForumCommunity</b></div>
+<div class='block-text'><br>On an unknown date around 2017, Indian training and assessment service Hub4Tech suffered a data breach due to SQL injection. The incident revealed almost 37 thousand unique email addresses and passwords stored as unsalted MD5 hashes. No response was received from Hub4Tech.<br><br><b>📩Email: </b> <code>redevils2005@libero.it</code><br><b>🔐Encrypted password: </b> 1627526699647be99623b10760e782c6<br><b>👤Nick: </b> antonio79<br><br></div>
+</div>
+<div id='p73' class='block'>
+<div class='block-title'><b>📨VerificationsIO</b></div>
+<div class='block-text'><br>In February 2019, the email verification service Verifications.io was damaged. Data in MongoDB was left publicly accessible without a password, which exposed 763 million unique emails, phone numbers and IPs. Passwords were not included in the data.<br><br><b>📩Email: </b> <code>redevils11@hotmail.fr</code><br><br><b>📩Email: </b> <code>redevils06@hotmail.co.uk</code><br><br><b>📩Email: </b> <code>redevils11@hotmail.co.uk</code><br><br></div>
+</div>
+<div id='p74' class='block'>
+<div class='block-title'><b>🤐AntiPublic</b></div>
+<div class='block-text'><br>In December 2016, a huge leak containing 458 million unique emails and passwords appeared in the public domain. It was used to hack accounts in which the owner reused his password. Similar leaks are also used to assess the novelty of data in other databases.<br><br><b>📩Email: </b> <code>redevils666@yahoo.com</code><br><b>🔑Password: </b> p1p1t1<br><br><b>📩Email: </b> <code>redevils79@yahoo.com</code><br><b>🔑Password: </b> sublime<br><br></div>
+</div>
+<div id='p75' class='block'>
+<div class='block-title'><b>🤺OnRPG</b></div>
+<div class='block-text'><br>In July 2016, online video game discussion platform OnRPG suffered a data breach. The breach included usernames, email addresses, IP addresses and passwords stored as vBulletin hashes. In total, 1 million users were affected.<br><br><b>📩Email: </b> <code>rayburn17_mutd@yahoo.com</code><br><b>🔐Encrypted password: </b> 72475513a07ebffcac9c1b7428ccd408<br><b>🍚Salt: </b> <Lw<br><b>🎯IP: </b> 60.51.158.153<br><b>👤Nick: </b> redevils17<br><br></div>
+</div>
+<div id='p76' class='block'>
+<div class='block-title'><b>📥MechoDownload</b></div>
+<div class='block-text'><br>In October 2013, the now defunct download website "Mecho Download" suffered a data leak. Because of it, 438 thousand records were disclosed. The data included email addresses, IP addresses, usernames and passwords as salted MD5 hashes.<br><br><b>📩Email: </b> <code>redevilsarmy@yahoo.com</code><br><b>🔐Encrypted password: </b> fec9ac93d3146e70f873cc959f49176c$U*}<br><b>🎯IP: </b> 124.82.12.235<br><b>👤Nick: </b> Lord_Amex<br><br></div>
+</div>
+<div id='p77' class='block'>
+<div class='block-title'><b>📡Animoto</b></div>
+<div class='block-text'><br>In July 2018, the cloud video creation service Animoto suffered a data leak. As a result of the leak, 22 million email accounts were affected. In addition, the data included names, dates of birth, country of origin, and salted SHA256 password hashes.<br><br><b>📩Email: </b> <code>amer.mehovic@yahoo.com</code><br><b>🔑Password: </b> redevils<br><br><b>📩Email: </b> <code>arhawks_2@yahoo.com</code><br><b>🔑Password: </b> redevils<br><br></div>
+</div>
+<div id='p78' class='block'>
+<div class='block-title'><b>📞Numpass 31kk+</b></div>
+<div class='block-text'><br>At the beginning of 2019, a Numpass file appeared on the network containing 31 million phones and passwords that the owners of these phones used on various services. Most likely, this file was compiled from many other leaks.<br><br><b>🔑Password: </b> reDevils585791878sp<br><b>📞Telephone: </b> <code>79061301153</code><br><br><b>🔑Password: </b> redevils585791878sp<br><b>📞Telephone: </b> <code>79061301143</code><br><br></div>
+</div>
+<div id='p79' class='block'>
+<div class='block-title'><b>📹Aipai</b></div>
+<div class='block-text'><br>In September 2016, Chinese gaming website Aipai.com leaked data online. They contained 6.5 million accounts. The data in the breach contains email addresses and MD5 password hashes.<br><br><b>📩Email: </b> <code>redevilstarwang@gmail.com</code><br><b>🔐Encrypted password: </b> e083a93e3d73d93a447eadd8c98e2f90<br><b>👤Nick: </b> BLMary<br><br><b>📩Email: </b> <code>redevils@live.cn</code><br><b>🔑Password: </b> redredred111<br><br></div>
+</div>
+<div id='p80' class='block'>
+<div class='block-title'><b>🎧ReverbNation</b></div>
+<div class='block-text'><br>In January 2014, ReverbNation, an online service designed to help musicians build their careers, suffered a leak. The data contained over 7 million accounts with unique email addresses and salted SHA1 passwords.<br><br><b>📩Email: </b> <code>redevilstudio@gmail.com</code><br><b>🔐Encrypted password: </b> 7c7b62cdd1aa8dc50055dff036d71122a449fad7<br><b>🍚Salt: </b> 6cb5da2bcdedf51453fb19fb146d33cf9e45b6ee<br><br></div>
+</div>
+<div id='p81' class='block'>
+<div class='block-title'><b>🏋️MyFitnessPal</b></div>
+<div class='block-text'><br>In February 2018, diet and exercise service MyFitnessPal suffered a data breach. The incident exposed 144 million unique emails along with names, IPs and passwords in the form of SHA-1 and bcrypt hashes. All data, except for bcrypt hashes, was later made publicly available.<br><br><b>📩Email: </b> <code>redevils0072000@yahoo.fr</code><br><b>🎯IP: </b> 82.66.89.216<br><b>👤Nick: </b> redevils_0072000<br><br></div>
+</div>
+<div id='p82' class='block'>
+<div class='block-title'><b>💭Disqus</b></div>
+<div class='block-text'><br>In October 2017, blog commenting service Disqus announced a leak. The violation dates back to July 2012 but was not detected earlier. The leak contained 17.5 million emails and usernames.<br><br><b>📩Email: </b> <code>kosovaar@postribe.com</code><br><b>🔐Encrypted password: </b> sha1$2a998$84bd7ee539051ed36f05a3e8ce0360fed56957c1<br><b>📆Registration date: </b> 2012-07-06 17:44:06<br><b>👤Nick: </b> redevils<br><br></div>
+</div>
+<div id='p83' class='block'>
+<div class='block-title'><b>🕸️000webhost</b></div>
+<div class='block-text'><br>Around March 2015, free web hosting provider 000webhost suffered a data breach. Almost 15 million customer records were exposed. The data was sold many times and became public in October. The leak included names, email addresses and passwords in plain text.<br><br><b>📩Email: </b> <code>redevils666@yahoo.com</code><br><b>🔑Password: </b> p1p1t1<br><b>🎯IP: </b> 202.70.61.14<br><b>👤Nick: </b> delared<br><br></div>
+</div>
+<div id='p84' class='block'>
+<div class='block-title'><b>🎥TNAFlix</b></div>
+<div class='block-text'><br>In June 2022, the porn site TNAFlix suffered a data leak that affected 1.3 million users. The breach included email addresses, usernames, IP addresses, and plain text passwords (note that for some reason the IP addresses were stored without dots).<br><br><b>📩Email: </b> <code>grahams1963@aol.com</code><br><b>🔑Password: </b> redevils<br><b>🎯IP: </b> <code>1544502752</code><br><b>👤Nick: </b> 7graham<br><br></div>
+</div>
+<div id='p85' class='block'>
+<div class='block-title'><b>👥Gravatar scrape 2023</b></div>
+<div class='block-text'><br>The Gravatar service allows users to use one avatar on multiple services. In January 2023, the data of 61 million users was collected from it using scraping. They included mails, nicknames and avatars.<br><br><b>📩Email: </b> <code>faizalmohammad00@gmail.com</code><br><b>👤Nick: </b> redevils1<br><b>🖼️Avatar: </b> https://secure.gravatar.com/avatar/fc5c96561525060ed0ce9edccc1aa6ec<br><br></div>
+</div>
+<div id='p86' class='block'>
+<div class='block-title'><b>🖊️Canva</b></div>
+<div class='block-text'><br>In May 2019, the graphic design tool Canva's website suffered a data breach. This leak affected 137 million subscribers. The exposed data included email, names, cities of residence, and passwords in the form of bcrypt hashes.<br><br><b>📩Email: </b> <code>redevils2706@outlook.fr</code><br><b>📆Registration date: </b> 2017-07-26 12:59:29<br><b>🇦🇺Language: </b> fr-FR<br><b>👤Nick: </b> redevils2706<br><br></div>
+</div>
+<div id='p87' class='block'>
+<div class='block-title'><b>🇻🇳Gamevn</b></div>
+<div class='block-text'><br>In May 2016, a data leak occurred on the GameVN gaming forum. The breach included email addresses, usernames and passwords stored as MD5 hashes. In total, 1.3 million users were affected.<br><br><b>📩Email: </b> <code>redevils2008@yahoo.com</code><br><b>🔐Encrypted password: </b> 222.254.198.96<br><b>🍚Salt: </b> 1786dc41879fa052b091ed9f632a8e47:QCo<br><b>👤Nick: </b> RedDevils2008<br><br></div>
+</div>
+<div id='p88' class='block'>
+<div class='block-title'><b>💰CryptoArchiveNoPublik</b></div>
+<div class='block-text'><br>A large collection of emails and passwords for them, collected in 2022 from leaks related to cryptocurrencies. Contains 71 million rows. Presumably used to hack accounts on crypto exchanges.<br><br><b>📩Email: </b> <code>redevils2007@gmail.com</code><br><b>🔑Password: </b> r1p3o5<br><br><b>📩Email: </b> <code>redevils2007@gmail.com</code><br><b>🔑Password: </b> 15pl0j<br><br></div>
+</div>
+<div id='p89' class='block'>
+<div class='block-title'><b>🧿EyeEm</b></div>
+<div class='block-text'><br>In February 2018, photography website EyeEm suffered a data breach. The database was later discovered among many other major incidents and contained nearly 20 million unique email addresses, as well as usernames, biographies and password hashes.<br><br><b>📩Email: </b> <code>foresight73@hotmail.com</code><br><b>🔑Password: </b> redevils<br><br></div>
+</div>
+<div id='p90' class='block'>
+<div class='block-title'><b>💌Love.mail.ru</b></div>
+<div class='block-text'><br>In February 2021, one of the mail.ru services (presumably the dating service Love.mail.ru) suffered from a vulnerability. This vulnerability allowed, using parsing, to collect data on 10 million users, including emails, names, residential addresses and dates of birth.<br><br><b>📩Email: </b> <code>redevils.ab7@mail.ru</code><br><br></div>
+</div>
+<div id='p91' class='block'>
+<div class='block-title'><b>🎍SubaGames</b></div>
+<div class='block-text'><br>In November 2016, game developer Suba Games suffered a breach that exposed 3.4 million unique email addresses. The data also included usernames and passwords in plain text or MD5 salted hashes. This site was later hacked again in 2017.<br><br><b>📩Email: </b> <code>redevilshah@yahoo.com</code><br><b>🔑Password: </b> shah0176299071<br><br></div>
+</div>
+<div id='p92' class='block'>
+<div class='block-title'><b>📔Taringa</b></div>
+<div class='block-text'><br>In September 2017, Taringa, known as the "Latin American Reddit", suffered a data breach. 28 million records were exposed, including names, email addresses and weak MD5 password hashes.<br><br><b>📩Email: </b> <code>jaumontroig@gmail.com</code><br><b>🔐Encrypted password: </b> 354a7e1ee6f448a30c41a4ea39f1b4ce<br><b>👤Nick: </b> Redevils<br><br></div>
+</div>
+<div id='p93' class='block'>
+<div class='block-title'><b>✈️Telegram 2020</b></div>
+<div class='block-text'><br>In 2020, a base of almost 40 million Telegram users leaked onto the Internet. The file contained user account IDs and their phone numbers, as well as the specified first and last names and usernames.<br><br><b>📞Telephone: </b> <code>79603482866</code><br><b>✈TelegramID: </b> <code>333050637</code><br><b>👤Nick: </b> ReDeViLs7<br><br></div>
+</div>
+<div id='p94' class='block'>
+<div class='block-title'><b>🔒NumPass 80M</b></div>
+<div class='block-text'><br>In August 2023, a fresh collection of Russian phone numbers and passwords appeared online, which were used by their owners on various websites. The database contains 80 million records and is a combination of leaks and stealer data.<br><br><b>🔑Password: </b> REdEViLS<br><b>📞Telephone: </b> <code>79934049082</code><br><br></div>
+</div>
+<div id='p95' class='block'>
+<div class='block-title'><b>🛡ArmorGames</b></div>
+<div class='block-text'><br>In January 2019, the website of the gaming portal Armor Games suffered a data leak. A total of 10.6 million email addresses were affected. Usernames, IPs, birthdays and passwords in SHA-1 hashes with salt were also revealed.<br><br><b>📩Email: </b> <code>simmisumo@gmail.com</code><br><b>🔑Password: </b> redevils6<br><br></div>
+</div>
+<div id='p96' class='block'>
+<div class='block-title'><b>💌InterPals</b></div>
+<div class='block-text'><br>At the end of 2015, the online dating site InterPals was hacked. 3.4 million accounts were exposed. These included email addresses, geographic locations, dates of birth, and salted password hashes.<br><br><b>📩Email: </b> <code>redevils_manchesterunited@hotmail.com</code><br><b>🔑Password: </b> A1zensosuke<br><br></div>
+</div>
+<div id='p97' class='block'>
+<div class='block-title'><b>🥑Aptoide</b></div>
+<div class='block-text'><br>In April 2020, the independent Android app store Aptoide suffered a data leak. 20 million customer records were exposed. The data included email addresses, IP addresses, names and passwords as unsalted SHA-1 hashes.<br><br><b>📩Email: </b> <code>limp_zuko@hotmail.com</code><br><b>🔑Password: </b> redevils32<br><br></div>
+</div>
+<div id='p98' class='block'>
+<div class='block-title'><b>👁️Zeeroq</b></div>
+<div class='block-text'><br>Around 2019, about 250 combo players were found in the open directory on the demo.zeeroq.com domain. The number of entries was more than 200 million. The leak contained emails and passwords in plain text.<br><br><b>📩Email: </b> <code>redevils30@hotmail.com</code><br><b>🔑Password: </b> kunaal12<br><br></div>
+</div>
+<div id='p99' class='block'>
+<div class='block-title'><b>✨Netlog</b></div>
+<div class='block-text'><br>In July 2018, the Belgian social network Netlog discovered a data breach of their systems that occurred in November 2012. The leak affected 49 million subscribers, whose emails and passwords were revealed.<br><br><b>📩Email: </b> <code>redevils73@hotmail.com</code><br><b>🔑Password: </b> rothwell<br><br></div>
+</div>
+<div id='p100' class='block'>
+<div class='block-title'><b>👽︎LolZTeam.net</b></div>
+<div class='block-text'><br>In May 2018, a leak occurred in the Russian hacker community Lolzteam. The attack resulted in the disclosure of data including names, email addresses and gender. In total, 405 thousand users were affected.<br><br><b>📩Email: </b> <code>redevilss@mail.ru</code><br><b>👤Nick: </b> Evgeha961<br><br></div>
+</div>
+<div id='p101' class='block'>
+<div class='block-title'><b>🪟Microsoft</b></div>
+<div class='block-text'><br>In June 2022, a list of emails and passwords of Microsoft users was published using a hacker formula. This list contained 54 million rows and was obtained by combining data from many other leaks.<br><br><b>📩Email: </b> <code>redevils84@hotmail.it</code><br><b>🔑Password: </b> giorgio86<br><br></div>
+</div>
+<div id='p102' class='block'>
+<div class='block-title'><b>🎏Taobao</b></div>
+<div class='block-text'><br>Around 2012, Chinese shopping site taobao.com suffered a data breach that affected more than 21 million subscribers. The data in the breach contains email addresses and passwords in plain text.<br><br><b>📩Email: </b> <code>redevilstar@gmail.com</code><br><b>🔑Password: </b> redevilstar<br><br></div>
+</div>
+<div id='p103' class='block'>
+<div class='block-title'><b>♨NetEase</b></div>
+<div class='block-text'><br>In October 2015, the Chinese website NetEase, located at 163.com, was the victim of a data breach that affected 234 million subscribers. The data contains emails and passwords in plain text.<br><br><b>📩Email: </b> <code>redevils2007@163.com</code><br><b>🔑Password: </b> dancer<br><br></div>
+</div>
+<div id='p104' class='block'>
+<div class='block-title'><b>💿︎8tracks</b></div>
+<div class='block-text'><br>In June 2017, the online playlist service 8Tracks suffered a leak that affected 18 million accounts. Mail and salted SHA-1 password hashes for most users were made publicly available.<br><br><b>📩Email: </b> <code>heyitsmekat15@aim.com</code><br><b>🔑Password: </b> redevils<br><br></div>
+</div>
+<div id='p105' class='block'>
+<div class='block-title'><b>💻︎2844</b></div>
+<div class='block-text'><br>In February 2018, a huge collection of nearly 3,000 suspected data breaches was discovered online. Each file contained an email address and text passwords.<br><br><b>📩Email: </b> <code>redevils4ever@live.co.uk</code><br><b>🔑Password: </b> 8sl958<br><b>🌐Leak site: </b> Evony.com<br><br></div>
+</div>
+<div id='p106' class='block'>
+<div class='block-title'><b>🧰Pemiblanc</b></div>
+<div class='block-text'><br>In April 2018, a Pemiblanc list containing 111 million emails and passwords was discovered on a French server. The data was collected as a result of various leaks from other services.<br><br><b>📩Email: </b> <code>redevils666@yahoo.com</code><br><b>🔑Password: </b> p1p1t1<br><br></div>
+</div>
+<div id='p107' class='block'>
+<div class='block-title'><b>🐼Dodonew</b></div>
+<div class='block-text'><br>At the end of 2011, data from the Chinese website Dodonew.com became publicly available. They contained 8.7 million accounts. The data in the breach contains email addresses and usernames.<br><br><b>📩Email: </b> <code>redevils@tin.it 140676</code><br><b>👤Nick: </b> l6366<br><br></div>
+</div>
+<div id='p108' class='block'>
+<div class='block-title'><b>⚡MindJolt</b></div>
+<div class='block-text'><br>In March 2019, online gaming site MindJolt suffered a breach that exposed 28 million unique email addresses. Names and dates of birth were also affected, but not passwords.<br><br><b>📩Email: </b> <code>redevils1226@aol.com</code><br><b>🔑Password: </b> cmac2<br><br></div>
+</div>
+</div>
+</div>
+<div class='right'>
+</div>
+</body>
+</html>
